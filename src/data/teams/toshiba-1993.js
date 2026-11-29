@@ -35,6 +35,109 @@ export const team = {
       url: "/teams/toshiba-1994",
     },
   },
+    transfers: {
+    incoming: [
+      {
+        playerId: "P00077",
+        name: "山路 嘉人",
+        from: "国士舘大",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00055",
+        name: "石崎 信弘",
+        from: "現役復帰",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00078",
+        name: "金　相煥",
+        from: "パナソニックガンバ大阪(Jリーグ)",
+        timing: "preseason",
+      },
+      {
+        name: "バルデス",
+        from: "ウニオン・エスパニョーラ(チリ)",
+        timing: "preseason",
+      },
+      {
+        name: "ペデルッチ",
+        from: "CAペニャロール(ウルグアイ)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00079",
+        name: "浅沼 達也",
+        from: "東京農業大",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00080",
+        name: "川合 孝治",
+        from: "青山学院大",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00081",
+        name: "加藤　剛",
+        from: "愛知学院大",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00082",
+        name: "高橋 真一郎",
+        from: "東北学院高",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00083",
+        name: "奥谷 将之",
+        from: "星稜高",
+        timing: "preseason",
+      },
+    ],
+    outgoing: [
+      {
+        playerId: "P00062",
+        name: "高本 詞史",
+        to: "名古屋グランパスエイト(Jリーグ)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00035",
+        name: "芳賀 淳一",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        name: "アセベド",
+        to: "CAフェニックス(ウルグアイ)",
+        timing: "preseason",
+      },
+      {
+        name: "バラン",
+        to: "CAベジャ・ビスタ(ウルグアイ)",
+        timing: "preseason",
+      },
+      {
+        name: "ビジャール",
+        to: "CAリーベル・プレート(ウルグアイ)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00047",
+        name: "保坂　孝",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00076",
+        name: "八谷 健二",
+        to: "",
+        timing: "preseason",
+      },
+    ],
+  },
 
   results: {
     league: {

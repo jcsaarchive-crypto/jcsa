@@ -31,6 +31,88 @@ export const team = {
       url: "/teams/toshiba-1992",
     },
   },
+    transfers: {
+    incoming: [
+      {
+        name: "デレオン",
+        from: "ボタフォゴ(ブラジル)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00072",
+        name: "白井　淳",
+        from: "田辺製薬(JSL2部)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00073",
+        name: "若林 秀行",
+        from: "古河電気工業(JSL1部)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00055",
+        name: "石崎 信弘",
+        from: "現役復帰",
+        timing: "midseason",
+      },
+    ],
+    outgoing: [
+      {
+        playerId: "P00036",
+        name: "芦澤 敏之",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        name: "カルバネッセ",
+        to: "CSCデポルティーボ・ラフェレレ(アルゼンチン)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00043",
+        name: "松元　晋",
+        to: "引退(運営委員就任)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00056",
+        name: "立石 勝志",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00045",
+        name: "柴崎　薫",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00058",
+        name: "菊池　淳",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00066",
+        name: "櫛引　実",
+        to: "大塚製薬(JSL2部)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00055",
+        name: "石崎 信弘",
+        to: "引退(コーチ専任、主務就任)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00063",
+        name: "二井 秀雄",
+        to: "シーズン中逝去",
+        timing: "midseason",
+      },
+    ],
+  },
 
   results: {
     league: {
@@ -115,7 +197,7 @@ export const players = [
     size: "188cm/81kg",
     birthplace: "ウルグアイ",
     previous:
-      "ナシオナル(ウルグアイ) - グレミオ(ブラジル) - コリンチャンス(ブラジル) - サントス(ブラジル) - ログロニェス(スペイン) - ナシオナル(ウルグアイ) - リバープレート(アルゼンチン) - ボタフォゴ(ブラジル)",
+      "ナシオナル・モンテビデオ(ウルグアイ) - グレミオFBPA(ブラジル) - コリンチャンス(ブラジル) - サントスFC(ブラジル) - CDログロニェス(スペイン) - ナシオナル・モンテビデオ(ウルグアイ) - CAリーベル・プレート(アルゼンチン) - ボタフォゴ(ブラジル)",
   },
   {
     id: "P00037",
@@ -148,7 +230,7 @@ export const players = [
     size: "168cm/65kg",
     birthplace: "ウルグアイ",
     previous:
-      "リバプール(ウルグアイ) - ウラカン(ウルグアイ) - ランプラ(ウルグアイ) - ウラカン・ブセオ(ウルグアイ) - リベル(ウルグアイ) - ナシオナル(ウルグアイ) - リバープレート(ウルグアイ)",
+      "リベルプールFC(ウルグアイ) - ウラカンFC(ウルグアイ) - ランプラ・ジュニオルスFC(ウルグアイ) - ウラカン・ブセオ(ウルグアイ) - CAリーベル・プレート(ウルグアイ) - ナシオナル・モンテビデオ(ウルグアイ) - エル・タンケ・シスレイ(ウルグアイ)",
   },
   {
     number: "10",
@@ -159,7 +241,7 @@ export const players = [
     size: "180cm/77kg",
     birthplace: "ウルグアイ",
     previous:
-      "プログレッソ(ウルグアイ) - ナシオナル(ウルグアイ) - ラバル(フランス) - デポルティボ・キト(エクアドル) - デフェンソール(ウルグアイ) - プログレッソ(ウルグアイ)",
+      "CAプログレッソ(ウルグアイ) - ナシオナル・モンテビデオ(ウルグアイ) - スタッド・ラヴァル(フランス) - CAプログレッソ(ウルグアイ) - デポルティーボ・キト(エクアドル) - デフェンソール・スポルティング(ウルグアイ) - CAプログレッソ(ウルグアイ)",
   },
   {
     id: "P00041",

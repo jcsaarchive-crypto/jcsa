@@ -37,6 +37,107 @@ export const team = {
       url: "/teams/toshiba-1995",
     },
   },
+    transfers: {
+    incoming: [
+      {
+        playerId: "P00084",
+        name: "小林 康紀",
+        from: "中央大",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00085",
+        name: "佐藤 義和",
+        from: "専修大",
+        timing: "preseason",
+      },
+      {
+        name: "朴 純泰",
+        from: "尚武サッカー団(韓国)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00086",
+        name: "千葉 泰伸",
+        from: "順天堂大",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00087",
+        name: "押田 和彦",
+        from: "国士舘大",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00088",
+        name: "望月 克哉",
+        from: "NKK(旧JFL2部)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00089",
+        name: "斉藤 仁志",
+        from: "日大山形高",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00090",
+        name: "新町 光寛",
+        from: "千葉敬愛高",
+        timing: "preseason",
+      },
+    ],
+    outgoing: [
+      {
+        playerId: "P00051",
+        name: "後藤 雅行",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00055",
+        name: "石崎 信弘",
+        to: "引退",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00078",
+        name: "金　相煥",
+        to: "甲府サッカークラブ(旧JFL)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00070",
+        name: "鈴木 政紀",
+        to: "ジュビロ磐田(Jリーグ)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00073",
+        name: "若林 秀行",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00060",
+        name: "中込 正行",
+        to: "PJMフューチャーズ(旧JFL)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00075",
+        name: "加藤 竜大",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00072",
+        name: "白井　淳",
+        to: "ガンバ大阪(Jリーグ)",
+        timing: "preseason",
+      },
+    ],
+  },
 
   results: {
     league: {

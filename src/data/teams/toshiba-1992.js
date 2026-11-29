@@ -37,6 +37,102 @@ export const team = {
       url: "/teams/toshiba-1993",
     },
   },
+    transfers: {
+    incoming: [
+      {
+        name: "アセベド",
+        from: "エストゥディアンテス・テコス(メキシコ)",
+        timing: "preseason",
+      },
+      {
+        name: "バラン",
+        from: "インデペンディエンテ・サンタフェ(コロンビア)",
+        timing: "preseason",
+      },
+      {
+        name: "ビジャール",
+        from: "CAペニャロール(ウルグアイ)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00074",
+        name: "木島　敦",
+        from: "東京農業大",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00075",
+        name: "加藤 竜大",
+        from: "習志野高",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00076",
+        name: "八谷 健二",
+        from: "ゲルマニア(ドイツ)",
+        timing: "preseason",
+      },
+    ],
+    outgoing: [
+      {
+        playerId: "P00040",
+        name: "八木 裕二",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        name: "デレオン",
+        to: "ナシオナル・モンテビデオ(ウルグアイ)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00068",
+        name: "田中 賢二",
+        to: "大塚製薬(旧JFL1部)",
+        timing: "preseason",
+      },
+      {
+        name: "ロペス",
+        to: "京都紫光クラブ(旧JFL2部)",
+        timing: "preseason",
+      },
+      {
+        name: "ペデルッチ",
+        to: "CAペニャロール(ウルグアイ)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00041",
+        name: "向島　建",
+        to: "清水FCエスパルス(Jリーグ)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00067",
+        name: "亀谷　誠",
+        to: "ヤンマーディーゼル(旧JFL1部)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00061",
+        name: "堀　孝史",
+        to: "三菱浦和FC(レッドダイヤモンズ)(Jリーグ)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00064",
+        name: "山田 徹哉",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00055",
+        name: "石崎 信弘",
+        to: "引退(ヘッドコーチ就任)",
+        timing: "preseason",
+      },
+    ],
+  },
 
   results: {
     league: {
@@ -119,7 +215,7 @@ export const players = [
     birth: "1959年9月25日",
     size: "179cm/70kg",
     birthplace: "ウルグアイ",
-    previous: "レーシング(ウルグアイ)",
+    previous: "デフェンソール(ウルグアイ) - デポルティーボ・ラ・コルーニャ(スペイン) - エストゥディアンテス・テコス(メキシコ)",
   },
   {
     id: "P00037",
@@ -151,7 +247,7 @@ export const players = [
     birth: "1961年11月22日",
     size: "186cm/81kg",
     birthplace: "ウルグアイ",
-    previous: "プログレッソ(ウルグアイ)",
+    previous: "CAレンティスタス(ウルグアイ) - ククタ・デポルティーボFC(コロンビア) - CAベジャ・ビスタ(ウルグアイ) - CAペニャロール(ウルグアイ) - デフェンソール(ウルグアイ) - CAペニャロール(ウルグアイ) - インデペンディエンテ・サンタフェ(コロンビア)",
   },
   {
     number: "10",
@@ -161,7 +257,7 @@ export const players = [
     birth: "1969年5月7日",
     size: "178cm/73kg",
     birthplace: "ウルグアイ",
-    previous: "ペニャロール(ウルグアイ)",
+    previous: "CAペニャロール(ウルグアイ)",
   },
   {
     id: "P00074",
