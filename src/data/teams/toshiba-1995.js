@@ -40,6 +40,121 @@ export const team = {
       url: "/teams/toshiba-consadole-sapporo-1996",
     },
   },
+    transfers: {
+    incoming: [
+      {
+        playerId: "P00091",
+        name: "岩崎 健二",
+        from: "早稲田大",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00092",
+        name: "中吉 裕司",
+        from: "駒澤大",
+        timing: "preseason",
+      },
+      {
+        name: "へジス",
+        from: "日立FC柏レイソル(旧JFL)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00093",
+        name: "村田 達哉",
+        from: "ヴェルディ川崎(Jリーグ)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00094",
+        name: "足立 恵蔵",
+        from: "ヴェルディ川崎(Jリーグ)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00095",
+        name: "出井 正知",
+        from: "駒澤大",
+        timing: "preseason",
+      },
+      {
+        name: "パベル",
+        from: "ジェフユナイテッド市原(Jリーグ)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00096",
+        name: "村田 信行",
+        from: "中京大",
+        timing: "preseason",
+      },
+      {
+        name: "ルイス",
+        from: "立正大",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00097",
+        name: "海老名 直俊",
+        from: "早稲田大",
+        timing: "preseason",
+      },
+    ],
+    outgoing: [
+            {
+        playerId: "P00039",
+        name: "羽賀 康徳",
+        to: "引退(コーチ就任)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00034",
+        name: "小野 誠司",
+        to: "NEC山形(旧JFL)",
+        timing: "preseason",
+      },
+      {
+        name: "朴 純泰(パク・スンタイ)",
+        to: "引退",
+        timing: "preseason",
+      },
+      {
+        name: "バルデス",
+        to: "セレッソ大阪(Jリーグ)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00042",
+        name: "白　榮玉",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00087",
+        name: "押田 和彦",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00088",
+        name: "望月 克哉",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00082",
+        name: "高橋 真一郎",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00083",
+        name: "奥谷 将之",
+        to: "",
+        timing: "preseason",
+      },
+    ],
+  },
 
   results: {
     league: {

@@ -212,7 +212,7 @@ export const players = [
   },
   {
     number: 6,
-    name: "朴 純泰(パク・スンタイ)",
+    name: "朴　純泰(パク・スンタイ)",
     latin: "PARK Sun-tae",
     position: "DF",
     birth: "1968年12月1日",

@@ -34,6 +34,294 @@ export const team = {
       url: "/teams/consadole-sapporo-1998",
     },
   },
+    transfers: {
+    incoming: [
+      {
+        playerId: "P00118",
+        name: "ディド",
+        from: "ジュビロ磐田(Jリーグ)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00119",
+        name: "田渕 龍二",
+        from: "大塚FCヴォルティス徳島(旧JFL)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00120",
+        name: "古川　毅",
+        from: "大塚FCヴォルティス徳島(旧JFL)",
+        timing: "preseason",
+      },
+      {
+        name: "バルデス",
+        from: "鳥栖フューチャーズ(旧JFL)",
+        timing: "preseason",
+      },
+      {
+        name: "マラドーナ",
+        from: "アビスパ福岡(Jリーグ)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00121",
+        name: "新村 泰彦",
+        from: "ジェフユナイテッド市原(Jリーグ)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00122",
+        name: "渡辺　卓",
+        from: "セレッソ大阪(Jリーグ)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00123",
+        name: "鳥居塚 伸人",
+        from: "コスモ石油四日市(旧JFL)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00124",
+        name: "黄川田 賢司",
+        from: "亜細亜大",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00114",
+        name: "吉成　大",
+        from: "スポルティング・クリスタル(ペルー)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00125",
+        name: "赤池 保幸",
+        from: "法政大",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00126",
+        name: "時岡 宏昌",
+        from: "鹿屋体育大",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00127",
+        name: "金子 真人",
+        from: "多々良学園高",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00128",
+        name: "岡田 直彦",
+        from: "前橋育英高",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00129",
+        name: "鮎貝 秀彦",
+        from: "習志野高",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00130",
+        name: "大野 貴史",
+        from: "初芝橋本高",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00131",
+        name: "山橋 貴史",
+        from: "セレッソ大阪(Jリーグ)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00132",
+        name: "工藤 英章",
+        from: "五戸高",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00133",
+        name: "森　敦彦",
+        from: "横浜フリューゲルス(Jリーグ)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00134",
+        name: "石塚 啓次",
+        from: "ヴェルディ川崎(Jリーグ)",
+        timing: "midseason",
+      },
+    ],
+    outgoing: [
+      {
+        playerId: "P00059",
+        name: "茶木 裕司",
+        to: "ブランメル仙台(旧JFL)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00100",
+        name: "平岡 宏章",
+        to: "アルビレオ新潟FC(北信越/地域決勝)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00081",
+        name: "加藤　剛",
+        to: "大分フットボールクラブ(旧JFL)",
+        timing: "preseason",
+      },
+      {
+        name: "パベル",
+        to: "スラヴィア・プラハ(チェコ)",
+        timing: "preseason",
+      },
+      {
+        name: "オテーロ",
+        to: "CAセロ(ウルグアイ)",
+        timing: "preseason",
+      },
+      {
+        name: "ルボシュ",
+        to: "FCスロヴァン・リベレツ(チェコ)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00103",
+        name: "財前 恵一",
+        to: "引退(ジュニアユースコーチ就任)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00104",
+        name: "吉田 裕幸",
+        to: "ブレイズ熊本(九州/地域決勝)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00071",
+        name: "新明 正広",
+        to: "ヴァンフォーレ甲府(旧JFL)",
+        timing: "preseason",
+      },
+      {
+        name: "ヨゼフ",
+        to: "FCスロヴァン・リベレツ(チェコ)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00094",
+        name: "足立 恵蔵",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00106",
+        name: "三浦 雅之",
+        to: "引退(ジュニアユース監督就任)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00069",
+        name: "油　弘幸",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00107",
+        name: "小池 大樹",
+        to: "ブレイズ熊本(九州/地域決勝)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00074",
+        name: "木島　敦",
+        to: "大分フットボールクラブ(旧JFL)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00080",
+        name: "川合 孝治",
+        to: "大分フットボールクラブ(旧JFL)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00065",
+        name: "後藤 静臣",
+        to: "大分フットボールクラブ(旧JFL)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00096",
+        name: "村田 信行",
+        to: "ブレイズ熊本(九州/地域決勝)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00090",
+        name: "新町 光寛",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00057",
+        name: "川浦 淳之",
+        to: "アミーゴスFC(神奈川県1部)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00091",
+        name: "岩崎 健二",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00052",
+        name: "菊池　勲",
+        to: "",
+        timing: "preseason",
+      },
+            {
+        playerId: "P00108",
+        name: "渡辺　晋",
+        to: "ヴァンフォーレ甲府(旧JFL)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00110",
+        name: "沖田　淳",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00111",
+        name: "牧田 一幸",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00112",
+        name: "笠原 恵太",
+        to: "ヴァンフォーレ甲府(旧JFL)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00116",
+        name: "松山 大地",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00117",
+        name: "金　錘成",
+        to: "在日朝鮮蹴球団(東京都2部)",
+        timing: "preseason",
+      },
+    ],
+  },
 
   results: {
     league: {
@@ -67,7 +355,7 @@ export const players = [
     size: "186cm/87kg",
     birthplace: "オランダ",
     previous:
-      "ADOデン・ハーグ - マツダスポーツクラブ/マツダサッカークラブ - 読売サッカークラブ - 読売ジュニオール - 名古屋グランパスエイト - ジュビロ磐田",
+      "ADOデン・ハーグ(オランダ) - マツダスポーツクラブ/マツダサッカークラブ - 読売サッカークラブ - 読売ジュニオール - 名古屋グランパスエイト - ジュビロ磐田",
   },
 
   {
@@ -314,7 +602,7 @@ export const players = [
     size: "172cm/67kg",
     birthplace: "ペルー",
     previous:
-      "帝京高 - 東芝/コンサドーレ札幌 - スポルティング・クリスタル",
+      "帝京高 - 東芝/コンサドーレ札幌 - スポルティング・クリスタル(ペルー)",
   },
 
   {

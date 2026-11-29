@@ -29,6 +29,143 @@ export const team = {
       url: "",
     },
   },
+    transfers: {
+    incoming: [
+      {
+        playerId: "P00315",
+        name: "梶野　智",
+        from: "セレッソ大阪(Jリーグ)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00316",
+        name: "木山 隆之",
+        from: "ガンバ大阪(Jリーグ)",
+        timing: "preseason",
+      },
+      {
+        name: "バウテル",
+        from: "本田技研工業(旧JFL)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00317",
+        name: "有馬 賢二",
+        from: "柏レイソル(Jリーグ)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00318",
+        name: "加藤 竜二",
+        from: "柏レイソル(Jリーグ)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00319",
+        name: "深川 友貴",
+        from: "セレッソ大阪(Jリーグ)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00320",
+        name: "村主 博正",
+        from: "本田技研工業(旧JFL)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00321",
+        name: "棚田　伸",
+        from: "柏レイソル(Jリーグ)",
+        timing: "midseason",
+      },
+      {
+        playerId: "P00322",
+        name: "埜下 荘司",
+        from: "横浜フリューゲルス(Jリーグ)",
+        timing: "midseason",
+      },
+      {
+        playerId: "P00323",
+        name: "関　浩二",
+        from: "東京ガスFC(旧JFL)",
+        timing: "midseason",
+      },
+    ],
+    outgoing: [
+      {
+        playerId: "P00101",
+        name: "朝倉 徳明",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00121",
+        name: "新村 泰彦",
+        to: "ジャトコFC(旧JFL)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00099",
+        name: "冨樫 剛一",
+        to: "引退(ヴェルディ川崎スクールコーチ就任)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00092",
+        name: "中吉 裕司",
+        to: "大分フットボールクラブ(旧JFL)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00115",
+        name: "小野 甲介",
+        to: "新日鐵室蘭(北海道1部)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00114",
+        name: "吉成　大",
+        to: "デポルティボ・アエル(ペルー)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00109",
+        name: "土田 哲也",
+        to: "引退",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00127",
+        name: "金子 真人",
+        to: "国士舘大進学",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00129",
+        name: "鮎貝 秀彦",
+        to: "国士舘大進学",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00132",
+        name: "工藤 英章",
+        to: "アステール青森FC(東北1部)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00133",
+        name: "森　敦彦",
+        to: "引退",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00134",
+        name: "石塚 啓次",
+        to: "ヴェルディ川崎(Jリーグ)",
+        timing: "preseason",
+      },
+    ],
+  },
 
   results: {
   league: {
