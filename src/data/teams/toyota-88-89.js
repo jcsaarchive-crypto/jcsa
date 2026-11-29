@@ -25,6 +25,54 @@ export const team = {
       url: "/teams/toyota-89-90",
     },
   },
+    transfers: {
+    incoming: [
+      {
+        playerId: "P00012",
+        name: "村上 一也",
+        from: "中京大",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00010",
+        name: "平沢 政輝",
+        from: "東海大一高",
+        timing: "preseason",
+      },
+      {
+        name: "エジソン・アギュアール",
+        from: "",
+        timing: "preseason",
+      },
+    ],
+    outgoing: [
+      {
+        name: "芦川 昌彦",
+        to: "引退(トヨタ自動車東富士YFCコーチ就任)",
+        timing: "preseason",
+      },
+      {
+        name: "中之 裕二",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        name: "青木 正英",
+        to: "中央防犯(東海)",
+        timing: "preseason",
+      },
+      {
+        name: "小山 里志",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        name: "サントス",
+        to: "",
+        timing: "preseason",
+      },
+    ],
+  },
 
   results: {
     league: {

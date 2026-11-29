@@ -29,6 +29,86 @@ export const team = {
       url: "/teams/toyota-90-91",
     },
   },
+    transfers: {
+    incoming: [
+      {
+        name: "アセド",
+        from: "インテル・ジ・リメイラ(ブラジル)",
+        timing: "preseason",
+      },
+      {
+        name: "ウンベルト",
+        from: "モジミリンEC(ブラジル)",
+        timing: "preseason",
+      },
+      {
+        name: "ジルシマール",
+        from: "インテル・ジ・リメイラ(ブラジル)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00011",
+        name: "柴田 圭司",
+        from: "関東自動車(神奈川県1部)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00018",
+        name: "小川 誠一",
+        from: "市立船橋高",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00023",
+        name: "行徳 浩二",
+        from: "ヴェルダー・ブレーメン・アマチュア(西ドイツ)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00044",
+        name: "山下 義孝",
+        from: "東芝(JSL2部)",
+        fromUrl: "/teams/toshiba-88-89",
+        timing: "preseason",
+      },
+    ],
+    outgoing: [
+      {
+        playerId: "P00139",
+        name: "小池 哲郎",
+        to: "引退(コーチ専任)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00140",
+        name: "田口 亮二",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        name: "エジソン・アギュアール",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        name: "ルイス・シルべーラ",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00141",
+        name: "江崎　功",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00027",
+        name: "高橋 清志",
+        to: "トヨタ自動車東富士YFC(静岡県)",
+        timing: "preseason",
+      },
+    ],
+  },
 
   results: {
     league: {
@@ -147,7 +227,7 @@ export const players = [
     birth: "1957年3月4日",
     size: "180cm/70kg",
     birthplace: "ブラジル",
-    previous: "インテルナシオナル・リメイラ(ブラジル)",
+    previous: "インテル・ジ・リメイラ(ブラジル)",
   },
 
   {
@@ -182,7 +262,7 @@ export const players = [
     birth: "1957年8月3日",
     size: "175cm/70kg",
     birthplace: "ブラジル",
-    previous: "モジミリン(ブラジル)",
+    previous: "AAポンチ・プレッタ(ブラジル) - オペラリオFC(ブラジル) - インデペンデンテFC(ブラジル) - AAポンチ・プレッタ(ブラジル) - ポルトゥゲーザ(ブラジル) - サンパウロFC(ブラジル) - サントスFC(ブラジル) - パウリスタFC(ブラジル) - ECバイーア(ブラジル) - CRヴァスコ・ダ・ガマ(ブラジル) - ECサント・アンドレ(ブラジル) - ウニオン・サンジョアンEC(ブラジル) - モジミリンEC(ブラジル)",
   },
 
   {
@@ -218,7 +298,7 @@ export const players = [
     size: "170cm/68kg",
     birthplace: "ブラジル",
     previous:
-      "インテルナシオナル・リメイラ(ブラジル) - バイーア(ブラジル) - パルメイラス(ブラジル) - アメリカ(ブラジル)",
+      "フルミネンセFC(ブラジル) - ECバイーア(ブラジル) - CRヴァスコ・ダ・ガマ(ブラジル) - フルミネンセFC(ブラジル) - アメリカFC(ブラジル) - SEパルメイラス(ブラジル) - クルゼイロEC(ブラジル) - インテル・ジ・リメイラ(ブラジル)",
   },
 
   {

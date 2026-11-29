@@ -33,6 +33,168 @@ export const team = {
       url: "/teams/toyota-91-92",
     },
   },
+    transfers: {
+    incoming: [
+      {
+        playerId: "P00002",
+        name: "大橋 昭好",
+        from: "ヤマハ発動機(JSL1部)",
+        fromUrl: "/teams/yamaha-89-90",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00004",
+        name: "鶴田 道弘",
+        from: "大阪体育大",
+        timing: "preseason",
+      },
+      {
+        name: "ジョルジーニョ",
+        from: "キンゼ・デ・ピラシカーバ(ブラジル)",
+        timing: "preseason",
+      },
+      {
+        name: "マルコン",
+        from: "ポルトゥゲーザ(ブラジル)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00021",
+        name: "中村　聖",
+        from: "トヨタ自動車東富士YFC(静岡県)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00025",
+        name: "松川 義和",
+        from: "トヨタ自動車東富士YFC(静岡県)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00001",
+        name: "太田 貴光",
+        from: "富士通沼津(静岡県1部)",
+        timing: "preseason",
+      },
+      {
+        name: "ニウソン",
+        from: "",
+        timing: "midseason",
+      },
+      {
+        playerId: "P00011",
+        name: "柴田 圭志",
+        from: "再登録",
+        timing: "midseason",
+      },
+      {
+        playerId: "P00020",
+        name: "森　浩作",
+        from: "再登録",
+        timing: "midseason",
+      },
+      {
+        playerId: "P00022",
+        name: "島村 征志",
+        from: "トヨタ自動車東富士YFC(静岡県)",
+        timing: "midseason",
+      },
+      {
+        playerId: "P00024",
+        name: "福元　誠",
+        from: "中京高",
+        timing: "midseason",
+      },
+      {
+        playerId: "P00027",
+        name: "高橋 清志",
+        from: "トヨタ自動車東富士YFC(静岡県)",
+        timing: "midseason",
+      },
+      {
+        playerId: "P00028",
+        name: "田中 秀昌",
+        from: "愛知学院大",
+        timing: "midseason",
+      },
+      {
+        playerId: "P00029",
+        name: "近　彰彦",
+        from: "トヨタ自動車東富士YFC(静岡県)",
+        timing: "midseason",
+      },
+      {
+        playerId: "P00030",
+        name: "加藤 宏章",
+        from: "トヨタ自動車東富士YFC(静岡県)",
+        timing: "midseason",
+      },
+    ],
+    outgoing: [
+      {
+        playerId: "P00135",
+        name: "植村 修一",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00136",
+        name: "飯塚 謙二",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        name: "アセド",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        name: "ウンベルト",
+        to: "モジミリンEC(ブラジル)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00137",
+        name: "池田 弘之",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00011",
+        name: "柴田 圭志",
+        to: "登録抹消",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00138",
+        name: "松永 利弘",
+        to: "トヨタ自動車東富士YFC(静岡県)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00020",
+        name: "森　浩作",
+        to: "登録抹消",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00044",
+        name: "山下 義孝",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        name: "アレシャンドレ・バリ",
+        to: "引退(通訳就任)",
+        timing: "preseason",
+      },
+      {
+        name: "ジルシマール",
+        to: "イタペルーナEC(ブラジル)",
+        timing: "midseason",
+      },
+    ],
+  },
 
   results: {
     league: {
@@ -203,7 +365,7 @@ export const players = [
     size: "175cm/65kg",
     birthplace: "ブラジル",
     previous:
-      "キンゼ・デ・ピラシカーバ(ブラジル) - サントス(ブラジル) - グレミオ(ブラジル) - グアラニ(ブラジル) - グレミオ(ブラジル)",
+      "マリーリアEC(ブラジル) - SEパルメイラス(ブラジル) - コリンチャンス(ブラジル) - グレミオFBPA(ブラジル) - グアラニFC(ブラジル) - サントスFC(ブラジル) - キンゼ・デ・ピラシカーバ(ブラジル)",
   },
 
   {
@@ -227,7 +389,7 @@ export const players = [
     size: "170cm/68kg",
     birthplace: "ブラジル",
     previous:
-      "インテルナシオナル・リメイラ(ブラジル) - バイーア(ブラジル) - パルメイラス(ブラジル) - アメリカ(ブラジル)",
+      "フルミネンセFC(ブラジル) - ECバイーア(ブラジル) - CRヴァスコ・ダ・ガマ(ブラジル) - フルミネンセFC(ブラジル) - アメリカFC(ブラジル) - SEパルメイラス(ブラジル) - クルゼイロEC(ブラジル) - インテル・ジ・リメイラ(ブラジル)",
   },
 
   {
@@ -357,7 +519,7 @@ export const players = [
     birth: "1970年3月11日",
     size: "173cm/65kg",
     birthplace: "ブラジル",
-    previous: "ポルトゲーザ(ブラジル)",
+    previous: "ポルトゥゲーザ(ブラジル)",
   },
 
   {
