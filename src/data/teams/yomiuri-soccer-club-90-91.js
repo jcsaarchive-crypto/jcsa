@@ -30,6 +30,115 @@ export const team = {
       url: "",
     },
   },
+    transfers: {
+    incoming: [
+     {
+        playerId: "P00513",
+        name: "坂下 博之",
+        from: "フジタ工業クラブ(JSL1部)",
+        fromUrl: "/teams/fujita-kogyo-89-90",
+        timing: "preseason",
+      },
+      {
+        playerId: "P01028",
+        name: "河本 充弘",
+        from: "読売ユース",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00099",
+        name: "富樫 剛一",
+        from: "読売ユース",
+        timing: "preseason",
+      },
+      {
+        playerId: "P01029",
+        name: "中村　忠",
+        from: "読売ユース",
+        timing: "preseason",
+      },
+      {
+        playerId: "P01030",
+        name: "岡本 賢二",
+        from: "東海大五高",
+        timing: "preseason",
+      },
+      {
+        name: "ペリクレス",
+        from: "ゴイアスEC(ブラジル)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P01031",
+        name: "三浦 知良",
+        from: "サントスFC(ブラジル)",
+        timing: "preseason",
+      },
+      {
+        name: "シルビオ",
+        from: "アメリカ・ミネイロ(ブラジル)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00323",
+        name: "関　浩二",
+        from: "読売ユース",
+        timing: "preseason",
+      },
+      {
+        name: "カルバリオ",
+        from: "PJMフューチャーズ(静岡県1部)",
+        timing: "midseason",
+      },
+    ],
+    outgoing: [
+      {
+        playerId: "P00118",
+        name: "ディド",
+        to: "読売ジュニオール(JSL2部)",
+        timing: "preseason",
+      },
+      {
+        name: "エジソン",
+        to: "フジタサッカークラブ(JSL2部)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00429",
+        name: "松木 安太郎",
+        to: "引退",
+        timing: "preseason",
+      },
+      {
+        name: "トレド",
+        to: "日本電装(東海)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00437",
+        name: "湯田 一弘",
+        to: "引退(国際武道大監督就任)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00431",
+        name: "千疋 美徳",
+        to: "NKK(JSL1部)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00440",
+        name: "岸野 靖之",
+        to: "引退(主務就任)",
+        timing: "preseason",
+      },
+      {
+        name: "シルビオ",
+        to: "",
+        timing: "midseason",
+      },
+    ],
+  },
 
   results: {
     league: {
@@ -311,7 +420,7 @@ export const players = [
     birth: "1967年2月26日",
     size: "175cm/65kg",
     birthplace: "静岡県",
-    previous: "静岡学園高 - CAジュベントス(ブラジル) - キンゼ・デ・ジャウー(ブラジル) - サントスFC(ブラジル) - SEマツバラ(ブラジル) - CRB(ブラジル) - コリチーバFC(ブラジル)",
+    previous: "静岡学園高 - CAジュベントス(ブラジル) - キンゼ・デ・ジャウー(ブラジル) - サントスFC(ブラジル) - SEマツバラ(ブラジル) - CRB(ブラジル) - コリチーバFC(ブラジル) - サントスFC(ブラジル)",
   },
   {
     number: "25",
@@ -342,7 +451,7 @@ export const players = [
     birth: "1964年6月7日",
     size: "177cm/69kg",
     birthplace: "ブラジル",
-    previous: "グアラニFC(ブラジル) - キンゼ・ジ・ピラシカーバ(ブラジル) - ウニオン・サンジョアンEC(ブラジル) - PJMフューチャーズ - 読売サッカークラブ",
+    previous: "グアラニFC(ブラジル) - キンゼ・ジ・ピラシカーバ(ブラジル) - ウニオン・サンジョアンEC(ブラジル) - PJMフューチャーズ",
   },
 ];
 
