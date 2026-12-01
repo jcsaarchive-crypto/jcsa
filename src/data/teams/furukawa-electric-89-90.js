@@ -23,7 +23,7 @@ export const team = {
     },
     next: {
       label: "90/91 古河電気工業",
-      url: "",
+      url: "/teams/furukawa-electric-90-91",
     },
   },
     transfers: {

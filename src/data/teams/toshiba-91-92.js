@@ -48,6 +48,7 @@ export const team = {
         playerId: "P00073",
         name: "若林 秀行",
         from: "古河電気工業(JSL1部)",
+        fromUrl:"/teams/furukawa-electric-90-91",
         timing: "preseason",
       },
       {
