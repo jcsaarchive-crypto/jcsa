@@ -25,6 +25,33 @@ export const team = {
       url: "",
     },
   },
+    transfers: {
+    incoming: [
+      {
+        playerId: "P00919",
+        name: "濁澤 一仁",
+        from: "東海大一高",
+        timing: "preseason",
+      },
+      {
+        name: "マウロ",
+        from: "ECプリマヴェーラ(ブラジル)",
+        timing: "preseason",
+      },
+      {
+        name: "セルジオ",
+        from: "セラーノ(ブラジル)",
+        timing: "preseason",
+      },
+    ],
+    outgoing: [
+      {
+        name: "ジョセ",
+        to: "引退",
+        timing: "preseason",
+      },
+    ],
+  },
   results: {
     league: {
       competition: "第25回日本サッカーリーグ1部",

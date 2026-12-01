@@ -61,13 +61,13 @@ export const team = {
       {
         playerId: "P00021",
         name: "中村　聖",
-        from: "トヨタ自動車東富士YFC(静岡県)",
+        from: "トヨタ自動車東富士YFC(静岡県1部)",
         timing: "preseason",
       },
       {
         playerId: "P00025",
         name: "松川 義和",
-        from: "トヨタ自動車東富士YFC(静岡県)",
+        from: "トヨタ自動車東富士YFC(静岡県1部)",
         timing: "preseason",
       },
       {
@@ -96,7 +96,7 @@ export const team = {
       {
         playerId: "P00022",
         name: "島村 征志",
-        from: "トヨタ自動車東富士YFC(静岡県)",
+        from: "トヨタ自動車東富士YFC(静岡県1部)",
         timing: "midseason",
       },
       {
@@ -108,7 +108,7 @@ export const team = {
       {
         playerId: "P00027",
         name: "高橋 清志",
-        from: "トヨタ自動車東富士YFC(静岡県)",
+        from: "トヨタ自動車東富士YFC(静岡県1部)",
         timing: "midseason",
       },
       {
@@ -120,13 +120,13 @@ export const team = {
       {
         playerId: "P00029",
         name: "近　彰彦",
-        from: "トヨタ自動車東富士YFC(静岡県)",
+        from: "トヨタ自動車東富士YFC(静岡県1部)",
         timing: "midseason",
       },
       {
         playerId: "P00030",
         name: "加藤 宏章",
-        from: "トヨタ自動車東富士YFC(静岡県)",
+        from: "トヨタ自動車東富士YFC(静岡県1部)",
         timing: "midseason",
       },
     ],
@@ -168,7 +168,7 @@ export const team = {
       {
         playerId: "P00138",
         name: "松永 利弘",
-        to: "トヨタ自動車東富士YFC(静岡県)",
+        to: "トヨタ自動車東富士YFC(静岡県1部)",
         timing: "preseason",
       },
       {

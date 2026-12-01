@@ -39,6 +39,166 @@ export const team = {
     },
   ],
 　},
+    transfers: {
+    incoming: [
+      {
+        name: "クリシューマ",
+        from: "SCインテルナシオナル(ブラジル)",
+        timing: "preseason",
+      },
+      {
+        name: "バチスタ",
+        from: "グアラニFC",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00142",
+        name: "江川 重光",
+        from: "本田技研工業(JSL1部)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00143",
+        name: "安原 成泰",
+        from: "大阪商業大",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00144",
+        name: "米倉　誠",
+        from: "NKK(JSL1部)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00145",
+        name: "吉山　修",
+        from: "西濃運輸(東海)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00146",
+        name: "森　直樹",
+        from: "トヨタ自動車東富士YFC(東海)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00011",
+        name: "柴田 圭志",
+        from: "再登録",
+        timing: "midseason",
+      },
+      {
+        playerId: "P00014",
+        name: "東　　泰",
+        from: "再登録",
+        timing: "midseason",
+      },
+      {
+        playerId: "P00020",
+        name: "森　浩作",
+        from: "再登録",
+        timing: "midseason",
+      },
+      {
+        playerId: "P00024",
+        name: "福元　誠",
+        from: "中京高",
+        timing: "midseason",
+      },
+      {
+        playerId: "P00027",
+        name: "高橋 清志",
+        from: "再登録",
+        timing: "midseason",
+      },
+      {
+        playerId: "P00030",
+        name: "加藤 宏章",
+        from: "再登録",
+        timing: "midseason",
+      },
+      {
+        playerId: "P00147",
+        name: "峰松 有道",
+        from: "トヨタ自動車東富士YFC(東海)",
+        timing: "midseason",
+      },
+    ],
+    outgoing: [
+      {
+        name: "ニウソン",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00011",
+        name: "柴田 圭志",
+        to: "登録抹消",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00014",
+        name: "東　　泰",
+        to: "登録抹消",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00017",
+        name: "市之瀬 秀樹",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        name: "マルコン",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00020",
+        name: "森　浩作",
+        to: "登録抹消",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00021",
+        name: "中村　聖",
+        to: "清水エスパルス(Jリーグ/1992)",
+        toUrl: "/teams/shimizu-s-pulse-1992",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00024",
+        name: "福元　誠",
+        to: "登録抹消",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00027",
+        name: "高橋 清志",
+        to: "登録抹消",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00030",
+        name: "加藤 宏章",
+        to: "登録抹消",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00001",
+        name: "太田 貴光",
+        to: "清水エスパルス(Jリーグ/1992)",
+        toUrl: "/teams/shimizu-s-pulse-1992",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00143",
+        name: "安原 成泰",
+        to: "名古屋グランパスエイト(Jリーグ/1992)",
+        timing: "midseason",
+      },
+    ],
+  },
 
   results: {
     league: {
@@ -295,7 +455,7 @@ export const players = [
     size: "180cm/78kg",
     birthplace: "ブラジル",
     previous:
-      "クリシューマEC(ブラジル) - アメリカ(ブラジル) - バングー(ブラジル) - 浦項製鉄アトムズ(韓国) - バングー(ブラジル) - ボタフォゴ(ブラジル) - インテルナシオナル(ブラジル)",
+      "クリシューマEC(ブラジル) - アメリカFC(ブラジル) - バングーAC(ブラジル) - 浦項製鉄アトムズ(韓国) - バングーAC(ブラジル) - ボタフォゴ(ブラジル) - SCインテルナシオナル(ブラジル)",
   },
 
   {
@@ -307,7 +467,7 @@ export const players = [
     size: "185cm/78kg",
     birthplace: "ブラジル",
     previous:
-      "グアラニ(ブラジル) - ブラガンチーノ(ブラジル)",
+      "CAブラガンチーノ(ブラジル) - グアラニFC(ブラジル)",
   },
 
   {

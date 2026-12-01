@@ -22,8 +22,26 @@ export const player = {
   history: [
     {
       season: "1990",
-      division: "静岡県",
+      division: "静岡県１部",
       jersey: "2",
+      team: "トヨタ自動車東富士YFC",
+
+      leagueMatches: "",
+      leagueGoals: "",
+
+      cupMatches: "-",
+      cupGoals: "",
+
+      emperorCupMatches: "-",
+      emperorCupGoals: "",
+
+      totalMatches: "",
+      totalGoals: "",
+    },
+    {
+      season: "1991",
+      division: "東海",
+      jersey: "",
       team: "トヨタ自動車東富士YFC",
 
       leagueMatches: "",

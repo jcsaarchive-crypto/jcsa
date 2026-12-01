@@ -41,7 +41,7 @@ export const player = {
     },
     {
       season: "1990",
-      division: "静岡県",
+      division: "静岡県１部",
       jersey: "18",
       team: "トヨタ自動車東富士YFC",
       leagueMatches: "",

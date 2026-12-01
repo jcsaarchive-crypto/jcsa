@@ -28,6 +28,88 @@ export const team = {
       url: "",
     },
   },
+    transfers: {
+    incoming: [
+      {
+        playerId: "P00905",
+        name: "伊達 倫央",
+        from: "筑波大",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00906",
+        name: "世登 泰二",
+        from: "東京農業大",
+        timing: "preseason",
+      },
+      {
+        name: "バルボーザ",
+        from: "",
+        timing: "midseason",
+      },
+    ],
+    outgoing: [
+      {
+        playerId: "P00332",
+        name: "向田 哲夫",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00339",
+        name: "長澤 和明",
+        to: "引退(コーチ就任)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00340",
+        name: "田代 正信",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00342",
+        name: "内山　勝",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00347",
+        name: "志田 文則",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00351",
+        name: "日下部 充",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00352",
+        name: "大河内 淳一",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00353",
+        name: "矢崎 和彦",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00357",
+        name: "岩谷 宗樹",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        name: "アディウソン",
+        to: "キンゼ・デ・ジャウー(ブラジル)",
+        timing: "midseason",
+      },
+    ],
+  },
   results: {
     league: {
       competition: "第25回日本サッカーリーグ1部",

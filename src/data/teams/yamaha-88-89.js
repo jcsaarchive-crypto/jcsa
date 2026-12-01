@@ -24,6 +24,45 @@ export const team = {
       url: "/teams/yamaha-89-90",
     },
   },
+    transfers: {
+    incoming: [
+      {
+        playerId: "P00251",
+        name: "大榎 克己",
+        from: "早稲田大",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00348",
+        name: "東川 昌典",
+        from: "国士舘大",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00358",
+        name: "米山 哲史",
+        from: "日本大",
+        timing: "preseason",
+      },
+      {
+        name: "アルベルト",
+        from: "SEパルメイラス(ブラジル)",
+        timing: "preseason",
+      },
+    ],
+    outgoing: [
+      {
+        name: "加藤 真史",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        name: "前原 一之",
+        to: "",
+        timing: "preseason",
+      },
+    ],
+  },
   results: {
     league: {
       competition: "第24回日本サッカーリーグ1部",

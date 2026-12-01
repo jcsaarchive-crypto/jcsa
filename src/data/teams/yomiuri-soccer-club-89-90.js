@@ -26,6 +26,65 @@ export const team = {
       url: "/teams/yomiuri-soccer-club-90-91",
     },
   },
+    transfers: {
+    incoming: [
+      {
+        playerId: "P00118",
+        name: "ディド",
+        from: "マツダサッカークラブ(JSL2部)",
+        fromUrl: "/teams/mazda-soccer-club-88-89",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00910",
+        name: "鋤柄 昌宏",
+        from: "筑波大",
+        timing: "preseason",
+      },
+      {
+        name: "バウテル",
+        from: "コリンチャンス(ブラジル)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00911",
+        name: "藤吉 信次",
+        from: "読売ユース",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00268",
+        name: "斉藤 浩史",
+        from: "読売ユース",
+        timing: "preseason",
+      },
+    ],
+    outgoing: [
+      {
+        playerId: "P00428",
+        name: "森　栄次",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00433",
+        name: "上島 康夫",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00435",
+        name: "大友 正人",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        name: "ミルトン",
+        to: "ボタフォゴ(ブラジル)",
+        timing: "preseason",
+      },
+    ],
+  },
   results: {
     league: {
       competition: "第25回日本サッカーリーグ1部",

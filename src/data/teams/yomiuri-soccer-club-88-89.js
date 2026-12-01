@@ -24,6 +24,50 @@ export const team = {
       url: "/teams/yomiuri-soccer-club-89-90",
     },
   },
+    transfers: {
+    incoming: [
+      {
+        playerId: "P00244",
+        name: "堀池　巧",
+        from: "順天堂大",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00443",
+        name: "浅岡 朝泰",
+        from: "日本鋼管(JSL1部)",
+        timing: "preseason",
+      },
+    ],
+    outgoing: [
+      {
+        name: "楠瀬 直木",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        playerId: "P01015",
+        name: "川勝 良一",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        name: "奥田 卓良",
+        to: "引退(コーチ専任)",
+        timing: "preseason",
+      },
+      {
+        name: "宮村 正志",
+        to: "読売ジュニア(関東)",
+        timing: "preseason",
+      },
+      {
+        name: "新井 信明",
+        to: "",
+        timing: "preseason",
+      },
+    ],
+  },
   results: {
     league: {
       competition: "第24回日本サッカーリーグ1部",

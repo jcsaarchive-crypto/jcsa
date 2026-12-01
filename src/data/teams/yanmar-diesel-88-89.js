@@ -28,6 +28,39 @@ export const team = {
       url: "/teams/yanmar-diesel-89-90",
     },
   },
+    transfers: {
+    incoming: [
+      {
+        playerId: "P00315",
+        name: "梶野　智",
+        from: "東京農業大",
+        timing: "preseason",
+      },
+      {
+        playerId: "P00464",
+        name: "長尾 光弘",
+        from: "福崎高",
+        timing: "preseason",
+      },
+    ],
+    outgoing: [
+      {
+        name: "神尾 明宏",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        name: "菅野 重彦",
+        to: "",
+        timing: "preseason",
+      },
+      {
+        name: "小西　忍",
+        to: "",
+        timing: "preseason",
+      },
+    ],
+  },
   results: {
     league: {
       competition: "第24回日本サッカーリーグ1部",
@@ -93,7 +126,7 @@ export const players = [
   {
     id: "P00448",
     number: "5",
-    name: "白澤 久則",
+    name: "白沢 久則",
     latin: "Hisanori SHIRASAWA",
     position: "MF",
     birth: "1964年12月13日",
