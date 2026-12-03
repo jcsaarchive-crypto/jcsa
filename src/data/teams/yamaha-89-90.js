@@ -25,7 +25,7 @@ export const team = {
     },
     next: {
       label: "90/91 ヤマハ発動機",
-      url: "",
+      url: "/teams/yamaha-90-91",
     },
   },
     transfers: {

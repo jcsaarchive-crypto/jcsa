@@ -1042,7 +1042,14 @@ export const playerPages = {
   P01041: "/players/kyoya-kazuyuki",
   P01042: "/players/kobayashi-futoshi",
   P01043: "/players/honmachi-naoki",
-
+  P01044: "/players/nakayama-masashi",
+  P01045: "/players/iwasaki-yasuyuki",
+  P01046: "/players/yoshimura-toshihiro",
+  P01047: "/players/abe-yuji1",
+  P01048: "/players/nagasawa-tetsu",
+  P01049: "/players/yonezawa-takeshi",
+  P01050: "/players/sugiyama-junichi",
+  P01051: "/players/hanba-yasuyoshi",
 
 
 
@@ -1138,6 +1145,7 @@ export const teamSeasonPages = {
   "全日空サッカークラブ|90/91": "/teams/ana-soccer-club-90-91",
   "三菱化成黒崎|1990": "/teams/mitsubishi-kasei-kurosaki-1990",
   "古河電気工業|90/91": "/teams/furukawa-electric-90-91",
+  "ヤマハ発動機|90/91": "/teams/yamaha-90-91",
 
 
 
