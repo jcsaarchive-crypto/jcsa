@@ -21,7 +21,7 @@ export const team = {
     },
     next: {
       label: "90/91 本田技研工業",
-      url: "",
+      url: "/teams/honda-giken-90-91",
     },
   },
     transfers: {

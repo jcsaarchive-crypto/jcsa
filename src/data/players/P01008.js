@@ -5,7 +5,7 @@ export const player = {
   nameEn: "Taiichi ITAGAKI",
   position: "FW",
   birth: "1961年3月31日",
-  birthplace: "―",
+  birthplace: "東京都",
   height: "173",
   weight: "68",
   education: "大阪体育大",

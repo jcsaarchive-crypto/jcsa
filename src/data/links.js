@@ -1050,6 +1050,16 @@ export const playerPages = {
   P01049: "/players/yonezawa-takeshi",
   P01050: "/players/sugiyama-junichi",
   P01051: "/players/hanba-yasuyoshi",
+  P01052: "/players/naito-naruyuki",
+  P01053: "/players/nakamikawa-tetsuji",
+  P01054: "/players/nishiashitani-koji",
+  P01055: "/players/watanabe-takahiro",
+  P01056: "/players/watanabe-tsutomu",
+  P01057: "/players/otsuka-masanori",
+  P01058: "/players/chiba-osamu1",
+  P01059: "/players/hasegawa-yoshiyuki",
+  P01060: "/players/yoshizawa-hideo",
+  P01061: "/players/murakami-shiro",
 
 
 
@@ -1146,6 +1156,7 @@ export const teamSeasonPages = {
   "三菱化成黒崎|1990": "/teams/mitsubishi-kasei-kurosaki-1990",
   "古河電気工業|90/91": "/teams/furukawa-electric-90-91",
   "ヤマハ発動機|90/91": "/teams/yamaha-90-91",
+  "本田技研工業|90/91": "/teams/honda-giken-90-91",
 
 
 

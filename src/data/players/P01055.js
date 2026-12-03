@@ -1,0 +1,55 @@
+export const player = {
+  id: "P01055",
+  name: "渡辺 隆広",
+  nameKana: "わたなべ たかひろ",
+  nameEn: "Takahiro WATANABE",
+  position: "MF",
+  birth: "1971年10月11日",
+  birthplace: "―",
+  height: "174",
+  weight: "75",
+  education: "浜名高",
+
+  history: [
+    {
+      season: "90/91",
+      division: "JSL１部",
+      jersey: "26",
+      team: "本田技研工業",
+      leagueMatches: "-",
+      leagueGoals: "",
+      cupMatches: 0,
+      cupGoals: 0,
+      emperorCupMatches: "-",
+      emperorCupGoals: "",
+      totalMatches: 0,
+      totalGoals: 0,
+    },
+  ],
+
+  totals: [
+    {
+      country: "日本",
+      division: "JSL１部",
+      leagueMatches: "-",
+      leagueGoals: "",
+      cupMatches: 0,
+      cupGoals: 0,
+      emperorCupMatches: "-",
+      emperorCupGoals: "",
+      totalMatches: 0,
+      totalGoals: 0,
+    },
+  ],
+
+  grandTotal: {
+    leagueMatches: "-",
+    leagueGoals: "",
+    cupMatches: 0,
+    cupGoals: 0,
+    emperorCupMatches: "-",
+    emperorCupGoals: "",
+    totalMatches: 0,
+    totalGoals: 0,
+  },
+};
