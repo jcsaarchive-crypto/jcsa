@@ -14,7 +14,7 @@ export const player = {
   height: 179,
   weight: 83,
 
-  education: "神戸FC",
+  education: "神戸フットボールクラブ",
 
   history: [
     {

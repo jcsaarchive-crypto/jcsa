@@ -2,7 +2,7 @@ export const player = {
   id: "P00315",
   name: "梶野　智",
   nameKana: "かじの さとし",
-  nameEn: "Satoshi KAJIJO",
+  nameEn: "Satoshi KAJINO",
   position: "DF/MF",
   birth: "1965年11月9日",
   birthplace: "愛知県",

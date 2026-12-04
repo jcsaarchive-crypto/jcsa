@@ -1060,6 +1060,11 @@ export const playerPages = {
   P01059: "/players/hasegawa-yoshiyuki",
   P01060: "/players/yoshizawa-hideo",
   P01061: "/players/murakami-shiro",
+  P01062: "/players/nishigaya-suguru",
+  P01063: "/players/kawamae-rikiya",
+  P01064: "/players/uno-hidenori",
+  P01065: "/players/morishima-hiroaki",
+  P01066: "/players/minamoto-katsuhiro",
 
 
 
@@ -1157,6 +1162,7 @@ export const teamSeasonPages = {
   "古河電気工業|90/91": "/teams/furukawa-electric-90-91",
   "ヤマハ発動機|90/91": "/teams/yamaha-90-91",
   "本田技研工業|90/91": "/teams/honda-giken-90-91",
+  "ヤンマーディーゼル|90/91": "/teams/yanmar-diesel-90-91",
 
 
 

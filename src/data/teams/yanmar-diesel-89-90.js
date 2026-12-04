@@ -22,7 +22,7 @@ export const team = {
     },
     next: {
       label: "90/91 ヤンマーディーゼル",
-      url: "",
+      url: "/teams/yanmar-diesel-90-91",
     },
   },
     transfers: {
@@ -123,7 +123,7 @@ export const players = [
     birth: "1964年12月13日",
     size: "178cm/80kg",
     birthplace: "兵庫県",
-    previous: "神戸FC",
+    previous: "神戸フットボールクラブ",
   },
   {
     id: "P00449",
@@ -282,7 +282,7 @@ export const players = [
     id: "P00315",
     number: "20",
     name: "梶野　智",
-    latin: "Satoshi KAJIJO",
+    latin: "Satoshi KAJINO",
     position: "DF",
     birth: "1965年11月9日",
     size: "176cm/72kg",

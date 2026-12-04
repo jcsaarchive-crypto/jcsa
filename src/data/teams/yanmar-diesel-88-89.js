@@ -132,7 +132,7 @@ export const players = [
     birth: "1964年12月13日",
     size: "178.5cm/80kg",
     birthplace: "兵庫県",
-    previous: "神戸FC",
+    previous: "神戸フットボールクラブ",
   },
   {
     id: "P00449",
