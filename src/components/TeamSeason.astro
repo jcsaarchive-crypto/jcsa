@@ -44,6 +44,9 @@ const standingsLinks = {
     JSL1: "/standings/1989-90-jsl1",
     JSL2: "/standings/1989-90-jsl2",
   },
+  "1990": {
+    KYUSHU: "/standings/1990-kyushu",
+  },
   "1991": {
     HOKKAIDO1: "/standings/1991-hokkaido1",
   },
@@ -59,7 +62,9 @@ const standingsDivision = /(?:JSL\s*1|日本サッカーリーグ\s*1|日本サ�
     ? "JSL2"
     : /北海道サッカーリーグ\s*[1１]部/.test(combinedCompetitionText)
       ? "HOKKAIDO1"
-      : null;
+      : /九州サッカーリーグ/.test(combinedCompetitionText)
+        ? "KYUSHU"
+        : null;
 const standingsUrl = standingsDivision ? standingsLinks[normalizedSeason]?.[standingsDivision] : null;
 
 const birthColumnLabel =

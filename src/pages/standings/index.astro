@@ -36,7 +36,14 @@ const competitions = [
   { key: "KANSAI", label: "関西", category: "regional", seasons: [] },
   { key: "CHUGOKU", label: "中国", category: "regional", seasons: [] },
   { key: "SHIKOKU", label: "四国", category: "regional", seasons: [] },
-  { key: "KYUSHU", label: "九州", category: "regional", seasons: [] },
+    {
+    key: "KYUSHU",
+    label: "九州",
+    category: "regional",
+    seasons: [
+      { label: "1990", competitionLabel: "九州サッカーリーグ", href: "/standings/1990-kyushu" },
+    ],
+  },
 ];
 
 const national = competitions.filter((item) => item.category === "national");
