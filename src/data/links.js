@@ -1065,6 +1065,16 @@ export const playerPages = {
   P01064: "/players/uno-hidenori",
   P01065: "/players/morishima-hiroaki",
   P01066: "/players/minamoto-katsuhiro",
+  P01067: "/players/sato-shokichi",
+  P01068: "/players/yamazaki-shinji",
+  P01069: "/players/murakami-mamoru",
+  P01070: "/players/sakonju-tatsuji",
+  P01071: "/players/takada-tetsuya1",
+  P01072: "/players/kanda-katsutoshi",
+  P01073: "/players/kiyotani-tsutomu",
+  P01074: "/players/kawahara-seiji",
+  P01075: "/players/ihara-yasuhide",
+  P01076: "/players/kidera-koichi",
 
 
 
@@ -1163,6 +1173,7 @@ export const teamSeasonPages = {
   "ヤマハ発動機|90/91": "/teams/yamaha-90-91",
   "本田技研工業|90/91": "/teams/honda-giken-90-91",
   "ヤンマーディーゼル|90/91": "/teams/yanmar-diesel-90-91",
+  "NKK|90/91": "/teams/nkk-90-91",
 
 
 

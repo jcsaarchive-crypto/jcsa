@@ -22,7 +22,7 @@ export const team = {
     },
     next: {
       label: "90/91 NKK",
-      url: "",
+      url: "/teams/nkk-90-91",
     },
   },
     transfers: {

@@ -124,6 +124,7 @@ export const team = {
         playerId: "P00431",
         name: "千疋 美徳",
         to: "NKK(JSL1部)",
+        toUrl: "/teams/nkk-90-91",
         timing: "preseason",
       },
       {
