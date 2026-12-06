@@ -1075,6 +1075,11 @@ export const playerPages = {
   P01074: "/players/kawahara-seiji",
   P01075: "/players/ihara-yasuhide",
   P01076: "/players/kidera-koichi",
+  P01077: "/players/matsushima-yoshihisa",
+  P01078: "/players/okanaka-hayato",
+  P01079: "/players/kawashima-toru",
+  P01080: "/players/shiokawa-tetsuya",
+  P01081: "/players/maeda-koji",
 
 
 
@@ -1174,6 +1179,7 @@ export const teamSeasonPages = {
   "本田技研工業|90/91": "/teams/honda-giken-90-91",
   "ヤンマーディーゼル|90/91": "/teams/yanmar-diesel-90-91",
   "NKK|90/91": "/teams/nkk-90-91",
+  "松下電器産業|90/91": "/teams/matsushita-electric-90-91",
 
 
 

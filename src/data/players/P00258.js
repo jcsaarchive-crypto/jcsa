@@ -15,7 +15,7 @@ export const player = {
       season: "1991",
       division: "関東",
       jersey: "",
-      team: "日産ファーム",
+      team: "日産FCファーム",
       leagueMatches: "",
       leagueGoals: "",
       cupMatches: "-",

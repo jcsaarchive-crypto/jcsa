@@ -22,7 +22,7 @@ export const team = {
     },
     next: {
       label: "90/91 松下電器産業",
-      url: "",
+      url: "/teams/matsushita-electric-90-91",
     },
   },
     transfers: {
