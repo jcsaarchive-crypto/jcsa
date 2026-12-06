@@ -44,6 +44,9 @@ const standingsLinks = {
     JSL1: "/standings/1989-90-jsl1",
     JSL2: "/standings/1989-90-jsl2",
   },
+  "1990/91": {
+    JSL1: "/standings/1990-91-jsl1",
+  },
   "1990": {
     KYUSHU: "/standings/1990-kyushu",
   },
@@ -52,7 +55,7 @@ const standingsLinks = {
   },
 };
 
-const normalizedSeason = String(team.season ?? "").trim().replace(/^88\/89$/, "1988/89").replace(/^89\/90$/, "1989/90");
+const normalizedSeason = String(team.season ?? "").trim().replace(/^88\/89$/, "1988/89").replace(/^89\/90$/, "1989/90").replace(/^90\/91$/, "1990/91");
 const competitionText = String(team.competition ?? "");
 const leagueCompetitionText = String(team.results?.league?.competition ?? "");
 const combinedCompetitionText = `${competitionText} ${leagueCompetitionText}`;

@@ -8,7 +8,7 @@ export const player = {
   birthplace: "埼玉県",
   height: "177",
   weight: "72",
-  education: "中央大附高-中央大（中退）",
+  education: "中央大附高-中央大(中退)",
 
   history: [
     {

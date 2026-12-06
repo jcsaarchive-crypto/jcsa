@@ -23,7 +23,7 @@ export const team = {
     },
     next: {
       label: "90/91 三菱自動車工業",
-      url: "",
+      url: "/teams/mitsubishi-motors-90-91",
     },
   },
     transfers: {
