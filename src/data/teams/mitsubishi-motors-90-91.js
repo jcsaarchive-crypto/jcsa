@@ -6,7 +6,7 @@ export const team = {
 
   founding: {
     year: 1950,
-    note: "三菱重工業より移管",
+    note: "",
   },
 
   season: "90/91",

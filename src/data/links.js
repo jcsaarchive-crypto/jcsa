@@ -1194,6 +1194,7 @@ export const teamSeasonPages = {
   "NKK|90/91": "/teams/nkk-90-91",
   "松下電器産業|90/91": "/teams/matsushita-electric-90-91",
   "三菱自動車工業|90/91": "/teams/mitsubishi-motors-90-91",
+  "フジタサッカークラブ|90/91": "/teams/fujita-soccer-club-90-91",
 
 
 
