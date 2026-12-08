@@ -1093,6 +1093,12 @@ export const playerPages = {
   P01092: "/players/sanbuichi-tsuyoshi",
   P01093: "/players/mashiko-akio",
   P01094: "/players/kitano-daisuke",
+  P01095: "/players/motoyoshi-takeshi",
+  P01096: "/players/tsuchida-mitsuhide",
+  P01097: "/players/takagi-takuya",
+  P01098: "/players/narahashi-akira",
+  P01099: "/players/omori-yojiro",
+  P01100: "/players/itamura-takashi",
 
 
 

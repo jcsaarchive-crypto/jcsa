@@ -38,16 +38,19 @@ export const team = {
   transfers: {
     incoming: [
       {
+        playerId: "P01095",
         name: "本吉　剛",
         from: "中央大",
         timing: "preseason",
       },
       {
+        playerId: "P01096",
         name: "槌田 光秀",
         from: "東亜建設工業(九州)",
         timing: "preseason",
       },
       {
+        playerId: "P01097",
         name: "高木 琢也",
         from: "大阪商業大",
         timing: "preseason",
@@ -58,6 +61,7 @@ export const team = {
         timing: "preseason",
       },
       {
+        playerId: "P01098",
         name: "名良橋 晃",
         from: "千葉英和高",
         timing: "preseason",
@@ -69,11 +73,13 @@ export const team = {
         timing: "preseason",
       },
       {
+        playerId: "P01099",
         name: "大森 洋次郎",
         from: "東海大",
         timing: "preseason",
       },
       {
+        playerId: "P01100",
         name: "板村 貴志",
         from: "広島工高",
         timing: "preseason",
@@ -190,6 +196,7 @@ export const players = [
     previous: "広島工高 - 東京農業大",
   },
   {
+    id: "P01095",
     number: "4",
     name: "本吉　剛",
     latin: "Takeshi MOTOYOSHI",
@@ -211,6 +218,7 @@ export const players = [
     previous: "市原緑高 - 国士舘大",
   },
   {
+    id: "P01096",
     number: "6",
     name: "槌田 光秀",
     latin: "Mitsuhide TSUCHIDA",
@@ -232,6 +240,7 @@ export const players = [
     previous: "日大高 - 東海大",
   },
   {
+    id: "P01097",
     number: "8",
     name: "高木 琢也",
     latin: "Takuya TAKAGI",
@@ -296,6 +305,7 @@ export const players = [
     previous: "市立船橋高",
   },
   {
+    id: "P01098",
     number: "14",
     name: "名良橋 晃",
     latin: "Akira NARAHASHI",
@@ -425,6 +435,7 @@ export const players = [
     previous: "宇都宮学園高",
   },
   {
+    id: "P01099",
     number: "26",
     name: "大森 洋次郎",
     latin: "Yojiro OMORI",
@@ -435,6 +446,7 @@ export const players = [
     previous: "藤沢西高 - 東海大",
   },
   {
+    id: "P01100",
     number: "27",
     name: "板村 貴志",
     latin: "Takashi ITAMURA",
