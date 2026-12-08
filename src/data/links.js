@@ -1080,6 +1080,19 @@ export const playerPages = {
   P01079: "/players/kawashima-toru",
   P01080: "/players/shiokawa-tetsuya",
   P01081: "/players/maeda-koji",
+  P01082: "/players/kino-tsuyoshi",
+  P01083: "/players/kamo-hajime",
+  P01084: "/players/yamamoto-fujio",
+  P01085: "/players/hatakeyama-kei",
+  P01086: "/players/sato-eiji",
+  P01087: "/players/ozaki-kazuo",
+  P01088: "/players/nakajima-shinichiro",
+  P01089: "/players/mizuuchi-takeshi",
+  P01090: "/players/sato-hiromichi",
+  P01091: "/players/sato-tsutomu",
+  P01092: "/players/sanbuichi-tsuyoshi",
+  P01093: "/players/mashiko-akio",
+  P01094: "/players/kitano-daisuke",
 
 
 
@@ -1180,6 +1193,7 @@ export const teamSeasonPages = {
   "ヤンマーディーゼル|90/91": "/teams/yanmar-diesel-90-91",
   "NKK|90/91": "/teams/nkk-90-91",
   "松下電器産業|90/91": "/teams/matsushita-electric-90-91",
+  "三菱自動車工業|90/91": "/teams/mitsubishi-motors-90-91",
 
 
 

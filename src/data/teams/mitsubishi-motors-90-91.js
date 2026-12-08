@@ -33,26 +33,31 @@ export const team = {
   transfers: {
     incoming: [
       {
+        playerId: "P01082",
         name: "木野　強",
         from: "法政大",
         timing: "preseason",
       },
       {
+        playerId: "P01083",
         name: "加茂　肇",
         from: "日本大",
         timing: "preseason",
       },
       {
+        playerId: "P01084",
         name: "山本 富士雄",
         from: "筑波大",
         timing: "preseason",
       },
       {
+        playerId: "P01085",
         name: "畠山　啓",
         from: "筑波大",
         timing: "preseason",
       },
       {
+        playerId: "P01086",
         name: "佐藤 英二",
         from: "三菱養和SC",
         timing: "preseason",
@@ -65,41 +70,49 @@ export const team = {
         timing: "preseason",
       },
       {
+        playerId: "P01087",
         name: "尾崎 加寿夫",
         from: "トゥル・デュッセルドルフ(西ドイツ)",
         timing: "preseason",
       },
       {
+        playerId: "P01088",
         name: "中嶋 晋一郎",
         from: "早稲田大",
         timing: "midseason",
       },
       {
+        playerId: "P01089",
         name: "水内　猛",
         from: "旭高",
         timing: "midseason",
       },
       {
+        playerId: "P01090",
         name: "佐藤 宏道",
         from: "習志野高",
         timing: "midseason",
       },
       {
+        playerId: "P01091",
         name: "佐藤　敦",
         from: "法政大",
         timing: "midseason",
       },
       {
+        playerId: "P01092",
         name: "三分一 剛",
         from: "早稲田大",
         timing: "midseason",
       },
       {
+        playerId: "P01093",
         name: "増子 明男",
         from: "宇都宮学園高",
         timing: "midseason",
       },
       {
+        playerId: "P01094",
         name: "北野 大助",
         from: "ロンドリーナSC(ブラジル)",
         timing: "midseason",
@@ -348,6 +361,7 @@ export const players = [
     previous: "神戸弘陵高",
   },
   {
+    id: "P01082",
     number: "18",
     name: "木野　強",
     latin: "Tsuyoshi KINO",
@@ -358,6 +372,7 @@ export const players = [
     previous: "武南高 - 法政大",
   },
   {
+    id: "P01083",
     number: "19",
     name: "加茂　肇",
     latin: "Hajime KAMO",
@@ -368,6 +383,7 @@ export const players = [
     previous: "浦和南高 - 日本大",
   },
   {
+    id: "P01084",
     number: "20",
     name: "山本 富士雄",
     latin: "Fujio YAMAMOTO",
@@ -378,6 +394,7 @@ export const players = [
     previous: "小田原高 - 筑波大",
   },
   {
+    id: "P01085",
     number: "21",
     name: "畠山　啓",
     latin: "Kei HATAKEYAMA",
@@ -410,6 +427,7 @@ export const players = [
     previous: "岡山理大付高 - 大阪経済大",
   },
   {
+    id: "P01086",
     number: "24",
     name: "佐藤 英二",
     latin: "Eiji SATO",
@@ -431,6 +449,7 @@ export const players = [
     previous: "安古市高 - 中央大 - マツダサッカークラブ",
   },
   {
+    id: "P01087",
     number: "26",
     name: "尾崎 加寿夫",
     latin: "Kazuo OZAKI",
@@ -441,6 +460,7 @@ export const players = [
     previous: "日大高 - 三菱重工業 - アルミニア・ビーレフェルト(西ドイツ) - FCザンクトパウリ(西ドイツ) - トゥル・デュッセルドルフ(西ドイツ)",
   },
   {
+    id: "P01088",
     number: "27",
     name: "中嶋 晋一郎",
     latin: "Shinichiro NAKAJIMA",
@@ -451,6 +471,7 @@ export const players = [
     previous: "暁星高 - 早稲田大",
   },
   {
+    id: "P01089",
     number: "28",
     name: "水内　猛",
     latin: "Takeshi MIZUUCHI",
@@ -461,6 +482,7 @@ export const players = [
     previous: "旭高",
   },
   {
+    id: "P01090",
     number: "29",
     name: "佐藤 宏道",
     latin: "Hiromichi SATO",
@@ -471,6 +493,7 @@ export const players = [
     previous: "習志野高",
   },
   {
+    id: "P01091",
     number: "30",
     name: "佐藤　敦",
     latin: "Tsutomu SATO",
@@ -481,6 +504,7 @@ export const players = [
     previous: "大宮東高 - 法政大",
   },
   {
+    id: "P01092",
     number: "31",
     name: "三分一 剛",
     latin: "Tsuyoshi SANBUICHI",
@@ -491,6 +515,7 @@ export const players = [
     previous: "修道高 - 早稲田大",
   },
   {
+    id: "P01093",
     number: "32",
     name: "増子 明男",
     latin: "Akio MASHIKO",
@@ -501,6 +526,7 @@ export const players = [
     previous: "宇都宮学園高",
   },
   {
+    id: "P01094",
     number: "33",
     name: "北野 大助",
     latin: "Daisuke KITANO",

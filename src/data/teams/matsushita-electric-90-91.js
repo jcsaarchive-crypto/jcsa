@@ -456,7 +456,7 @@ export const players = [
   },
   {
     id: "P00593",
-    number: "29",
+    number: "28",
     name: "松永 英機",
     latin: "Hideki MATSUNAGA",
     position: "DF",

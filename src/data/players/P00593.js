@@ -127,7 +127,7 @@ export const player = {
     {
       season: "90/91",
       division: "JSL１部",
-      jersey: "29",
+      jersey: "28",
       team: "松下電器産業",
       leagueMatches: 0,
       leagueGoals: 0,
