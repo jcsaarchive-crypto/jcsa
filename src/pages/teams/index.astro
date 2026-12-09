@@ -4,6 +4,20 @@ import SiteHeader from "../../components/SiteHeader.astro";
 // records は提供された現行ファイルの収録情報をそのまま保持。
 // 系譜の名称はユーザー確定順（最新 → 最古）。
 const records = [
+ {
+    "season": "1988",
+    "competition": "関東サッカーリーグ",
+    "name": "千葉教員SC",
+    "url": "/teams/chiba-kyoin-sc-1988",
+    "rank": 3
+ },
+ {
+    "season": "1988",
+    "competition": "関東サッカーリーグ",
+    "name": "埼玉教員SC",
+    "url": "/teams/saitama-kyoin-sc-1988",
+    "rank": 5
+  },
   {
     "season": "88/89",
     "competition": "日本サッカーリーグ1部",
@@ -680,6 +694,7 @@ const records = [
 // ユーザー確認済みの29クラブ系譜（最新名称 → 最古名称）。
 // records の当時の名称・URL・順位は変更しない。
 const clubDefinitions = [
+  { name: "さいたまサッカークラブ", kana: "さいたまさっかーくらぶ", aliases: ["さいたまサッカークラブ", "埼玉サッカークラブ", "埼玉教員SC"] },
   { name: "ギラヴァンツ北九州", kana: "ぎらゔぁんつきたきゅうしゅう", aliases: ["ギラヴァンツ北九州", "ニューウェーブ北九州", "三菱化学黒崎", "三菱化成黒崎"] },
   { name: "日本製鉄室蘭", kana: "にっぽんせいてつむろらん", aliases: ["日本製鉄室蘭", "新日鐵住金室蘭", "新日鐵室蘭"] },
   { name: "NKK", kana: "えぬけーけー", aliases: ["NKK", "日本鋼管"] },
@@ -728,7 +743,7 @@ const kanaGroup = (kana) => {
 const recordNameToClub = { "東芝 / コンサドーレ札幌": "北海道コンサドーレ札幌" };
 const definedNames = new Set(clubDefinitions.flatMap((club) => club.aliases));
 const unmatchedNames = [...new Set(records.map((record) => record.name))].filter((name) => !definedNames.has(name) && !recordNameToClub[name]);
-const independentKana = {"大阪ガス": "おおさかがす", "東邦チタニウム": "とうほうちたにうむ", "藤枝市役所": "ふじえだしやくしょ"};
+const independentKana = {"大阪ガス": "おおさかがす", "東邦チタニウム": "とうほうちたにうむ", "藤枝市役所": "ふじえだしやくしょ", "千葉教員SC": "ちばきょういんえすしー"};
 const independentClubs = unmatchedNames.map((name) => ({ name, kana: independentKana[name] ?? name, aliases: [name] }));
 const allDefinitions = [...clubDefinitions, ...independentClubs];
 const clubs = allDefinitions.map((club) => ({
@@ -754,7 +769,7 @@ const indexed = headings.map((heading) => ({ heading, clubs: clubs.filter((club)
       <p class="eyebrow">CLUB INDEX</p>
       <h1>チームから探す</h1>
       <p class="intro">チーム名を選ぶと、収録済みのシーズンが開きます。各シーズンから当時のチームページへ進めます。</p>
-      <p class="notice">確認済みの28クラブ系譜を統合。旧名称からも探せます。</p>
+      <p class="notice">旧名称からも探せます。</p>
       <div class="search-area">
         <label for="club-search">チーム名を検索（旧名称も対象）</label>
         <input id="club-search" type="search" placeholder="例：東芝、古河電気工業、日立製作所" autocomplete="off" />

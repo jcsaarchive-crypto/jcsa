@@ -1201,6 +1201,8 @@ export const teamSeasonPages = {
   "松下電器産業|90/91": "/teams/matsushita-electric-90-91",
   "三菱自動車工業|90/91": "/teams/mitsubishi-motors-90-91",
   "フジタサッカークラブ|90/91": "/teams/fujita-soccer-club-90-91",
+  "埼玉教員SC|1988": "/teams/saitama-kyoin-sc-1988",
+  "千葉教員SC|1988": "/teams/chiba-kyoin-sc-1988",
 
 
 
