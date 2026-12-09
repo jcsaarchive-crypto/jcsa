@@ -2,7 +2,7 @@ export const team = {
   name: "千葉教員SC",
   officialName: "千葉教員サッカークラブ",
   abbreviation: "千葉教員",
-  location: "千葉県千葉市葛城1-5-2千葉高校内",
+  location: "千葉県千葉市葛城1-5-2 千葉高校内",
   founding: {
     year: 1963,
     note: "",

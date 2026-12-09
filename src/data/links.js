@@ -1099,6 +1099,7 @@ export const playerPages = {
   P01098: "/players/narahashi-akira",
   P01099: "/players/omori-yojiro",
   P01100: "/players/itamura-takashi",
+  P01101: "/players/koshiba-kenji",
 
 
 
@@ -1203,6 +1204,7 @@ export const teamSeasonPages = {
   "フジタサッカークラブ|90/91": "/teams/fujita-soccer-club-90-91",
   "埼玉教員SC|1988": "/teams/saitama-kyoin-sc-1988",
   "千葉教員SC|1988": "/teams/chiba-kyoin-sc-1988",
+  "神奈川県教員SC|1988": "/teams/kanagawa-ken-kyoin-sc-1988",
 
 
 
