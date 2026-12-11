@@ -26,6 +26,13 @@ const records = [
     "rank": 7
   },
   {
+    "season": "1988",
+    "competition": "関東サッカーリーグ",
+    "name": "茨城日立",
+    "url": "/teams/ibaraki-hitachi-1988",
+    "rank": 8
+  },
+  {
     "season": "88/89",
     "competition": "日本サッカーリーグ1部",
     "name": "日産自動車",
@@ -750,7 +757,7 @@ const kanaGroup = (kana) => {
 const recordNameToClub = { "東芝 / コンサドーレ札幌": "北海道コンサドーレ札幌" };
 const definedNames = new Set(clubDefinitions.flatMap((club) => club.aliases));
 const unmatchedNames = [...new Set(records.map((record) => record.name))].filter((name) => !definedNames.has(name) && !recordNameToClub[name]);
-const independentKana = {"大阪ガス": "おおさかがす", "東邦チタニウム": "とうほうちたにうむ", "藤枝市役所": "ふじえだしやくしょ", "千葉教員SC": "ちばきょういんえすしー", "神奈川県教員SC": "かながわけんきょういんえすしー"};
+const independentKana = {"大阪ガス": "おおさかがす", "東邦チタニウム": "とうほうちたにうむ", "藤枝市役所": "ふじえだしやくしょ", "千葉教員SC": "ちばきょういんえすしー", "神奈川県教員SC": "かながわけんきょういんえすしー", "茨城日立": "いばらきひたち"};
 const independentClubs = unmatchedNames.map((name) => ({ name, kana: independentKana[name] ?? name, aliases: [name] }));
 const allDefinitions = [...clubDefinitions, ...independentClubs];
 const clubs = allDefinitions.map((club) => ({

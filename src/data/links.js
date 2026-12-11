@@ -1205,6 +1205,7 @@ export const teamSeasonPages = {
   "埼玉教員SC|1988": "/teams/saitama-kyoin-sc-1988",
   "千葉教員SC|1988": "/teams/chiba-kyoin-sc-1988",
   "神奈川県教員SC|1988": "/teams/kanagawa-ken-kyoin-sc-1988",
+  "茨城日立|1988": "/teams/ibaraki-hitachi-1988",
 
 
 
