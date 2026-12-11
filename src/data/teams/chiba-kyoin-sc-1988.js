@@ -354,7 +354,7 @@ export const players = [
 
 export const staff = [
   {
-    role: "代表/監督",
+    role: "代表者/監督",
     name: "梶原 由紀夫",
   },
   {
