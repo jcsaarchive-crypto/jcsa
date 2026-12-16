@@ -111,7 +111,7 @@ export const players = [
   {
     number: "8",
     name: "福田　靖",
-    latin: "―",
+    latin: "Yasushi FUKUDA",
     position: "FW",
     birth: "1961年11月5日",
     size: "168cm/62kg",
