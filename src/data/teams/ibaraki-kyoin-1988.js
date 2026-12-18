@@ -5,7 +5,7 @@ export const team = {
   location: "茨城県古河市旭町2-4-5 古河第一高校内",
   founding: {
     year: 1955,
-    note: "(1949年)",
+    note: "1949年",
   },
   season: "1988",
   competition: "関東サッカーリーグ",

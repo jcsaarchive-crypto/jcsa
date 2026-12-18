@@ -1100,6 +1100,20 @@ export const playerPages = {
   P01099: "/players/omori-yojiro",
   P01100: "/players/itamura-takashi",
   P01101: "/players/koshiba-kenji",
+  P01102: "/players/kawagoe-shinsuke",
+  P01103: "/players/okuma-kiyoshi",
+  P01104: "/players/endo-haruhiko",
+  P01105: "/players/sato-takanori1",
+  P01106: "/players/yano-masahiko",
+  P01107: "/players/hase-yukihiro",
+  P01108: "/players/nozawa-akira",
+  P01109: "/players/hiroto-masayuki",
+  P01110: "/players/aoki-shigenari",
+  P01111: "/players/nishiya-minoru",
+  P01112: "/players/kawarazaki-ryuichiro",
+  P01113: "/players/tanaka-shinichi",
+  P01114: "/players/asano-hirofumi",
+  P01115: "/players/kamidozono-koji",
 
 
 
@@ -1209,6 +1223,7 @@ export const teamSeasonPages = {
   "古河電工千葉|1988": "/teams/furukawa-electric-chiba-1988",
   "東京教員クラブ|1988": "/teams/tokyo-kyoin-club-1988",
   "茨城教員|1988": "/teams/ibaraki-kyoin-1988",
+  "東京ガス|1988": "/teams/tokyo-gas-1988",
 
 
 
