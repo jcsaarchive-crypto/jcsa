@@ -1114,6 +1114,10 @@ export const playerPages = {
   P01113: "/players/tanaka-shinichi",
   P01114: "/players/asano-hirofumi",
   P01115: "/players/kamidozono-koji",
+  P01116: "/players/yamadera-toshihiko",
+  P01117: "/players/oshiba-akira",
+  P01118: "/players/oshiba-tsuyoshi",
+  P01119: "/players/iino-atsushi",
 
 
 
@@ -1224,6 +1228,7 @@ export const teamSeasonPages = {
   "東京教員クラブ|1988": "/teams/tokyo-kyoin-club-1988",
   "茨城教員|1988": "/teams/ibaraki-kyoin-1988",
   "東京ガス|1988": "/teams/tokyo-gas-1988",
+  "韮葉サッカークラブ|1988": "/teams/niraha-soccer-club-1988",
 
 
 

@@ -391,7 +391,7 @@ export const players = [
   {
     id: "P00356",
     number: "21",
-    name: "尾﨑 勇史",
+    name: "尾崎 勇史",
     latin: "Yushi OZAKI",
     position: "GK",
     birth: "1969年3月24日",
