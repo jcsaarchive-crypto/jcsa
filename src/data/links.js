@@ -1118,6 +1118,19 @@ export const playerPages = {
   P01117: "/players/oshiba-akira",
   P01118: "/players/oshiba-tsuyoshi",
   P01119: "/players/iino-atsushi",
+  P01120: "/players/arai-nobuyuki",
+  P01121: "/players/saito-hajime",
+  P01122: "/players/hirauchi-shuji",
+  P01123: "/players/takabatake-tetsuya",
+  P01124: "/players/yoneyama-ryuichi",
+  P01125: "/players/takahashi-toshinori",
+  P01126: "/players/yoshida-ken",
+  P01127: "/players/hasumi-kazutaka",
+  P01128: "/players/ko-shoryu",
+  P01129: "/players/takeuchi-shinobu",
+  P01130: "/players/sakuma-katsuya",
+  P01131: "/players/kobayashi-tatsuaki",
+  P01132: "/players/kojima-takeshi1",
 
 
 

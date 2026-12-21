@@ -1,7 +1,7 @@
 export const team = {
   name: "読売ジュニア",
   officialName: "読売サッカークラブジュニア",
-  abbreviation: "読売クラブジュニア、読売クラブJ",
+  abbreviation: "読売クラブジュニア / 読売クラブJ",
   location: "神奈川県川崎市多摩区菅仙谷4-1-1",
   founding: {
     year: 1965,
@@ -70,6 +70,7 @@ export const players = [
     previous: "堀越高",
   },
   {
+    id: "P01120",
     number: "3",
     name: "荒井 信行",
     latin: "Nobuyuki ARAI",
@@ -90,6 +91,7 @@ export const players = [
     previous: "読売ユース",
   },
   {
+    id: "P01121",
     number: "5",
     name: "斉藤　元",
     latin: "Hajime SAITO",
@@ -111,6 +113,7 @@ export const players = [
     previous: "読売ユース - 読売ジュニア - 読売サッカークラブ",
   },
   {
+    id: "P01122",
     number: "7",
     name: "平内 秀司",
     latin: "Shuji HIRAUCHI",
@@ -121,6 +124,7 @@ export const players = [
     previous: "読売ユース",
   },
   {
+    id: "P01123",
     number: "8",
     name: "高畠 哲也",
     latin: "Tetsuya TAKABATAKE",
@@ -131,6 +135,7 @@ export const players = [
     previous: "読売ユース",
   },
   {
+    id: "P01124",
     number: "9",
     name: "米山 隆一",
     latin: "Ryuichi YONEYAMA",
@@ -152,6 +157,7 @@ export const players = [
     previous: "読売ユース - 青山学院大",
   },
   {
+    id: "P01125",
     number: "11",
     name: "高橋 利徳",
     latin: "Toshinori TAKAHASHI",
@@ -172,6 +178,7 @@ export const players = [
     previous: "昭和一高",
   },
   {
+    id: "P01126",
     number: "13",
     name: "吉田　謙",
     latin: "Ken YOSHIDA",
@@ -182,6 +189,7 @@ export const players = [
     previous: "読売ユース",
   },
   {
+    id: "P01127",
     number: "14",
     name: "蓮見 和隆",
     latin: "Kazutaka HASUMI",
@@ -212,6 +220,7 @@ export const players = [
     previous: "帝京大付高",
   },
   {
+    id: "P01128",
     number: "17",
     name: "高野 勝龍",
     latin: "Shoryu TAKANO",
@@ -222,6 +231,7 @@ export const players = [
     previous: "三菱養和SC",
   },
   {
+    id: "P01129",
     number: "18",
     name: "竹内　忍",
     latin: "Shinobu TAKEUCHI",
@@ -242,6 +252,7 @@ export const players = [
     previous: "玉川学園高",
   },
   {
+    id: "P01130",
     number: "20",
     name: "佐久間 克也",
     latin: "Katsuya SAKUMA",
@@ -252,6 +263,7 @@ export const players = [
     previous: "本郷高",
   },
   {
+    id: "P01131",
     number: "21",
     name: "小林 達明",
     latin: "Tatsuaki KOBAYASHI",
@@ -262,6 +274,7 @@ export const players = [
     previous: "稲城高 - 国士舘大",
   },
   {
+    id: "P01132",
     number: "22",
     name: "小島 武志",
     latin: "Takeshi KOJIMA",
