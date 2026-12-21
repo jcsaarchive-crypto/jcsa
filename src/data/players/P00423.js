@@ -11,8 +11,8 @@ export const player = {
   death: "",
   birthplace: "―",
 
-  height: "",
-  weight: "",
+  height: 177,
+  weight: 75,
 
   education: "暁星高",
 
@@ -31,6 +31,20 @@ export const player = {
       totalMatches: "-",
       totalGoals: "",
     },
+    {
+      season: "1989",
+      division: "関東",
+      jersey: "19",
+      team: "読売ジュニア",
+      leagueMatches: "",
+      leagueGoals: "",
+      cupMatches: "-",
+      cupGoals: "",
+      emperorCupMatches: "",
+      emperorCupGoals: "",
+      totalMatches: "",
+      totalGoals: "",
+    },
   ],
 
   totals: [
@@ -45,16 +59,28 @@ export const player = {
       totalMatches: "-",
       totalGoals: "",
     },
+    {
+      country: "日本",
+      division: "関東１部",
+      leagueMatches: "",
+      leagueGoals: "",
+      cupMatches: "-",
+      cupGoals: "",
+      emperorCupMatches: "",
+      emperorCupGoals: "",
+      totalMatches: "",
+      totalGoals: "",
+    },
   ],
 
   grandTotal: {
-    leagueMatches: "-",
+    leagueMatches: "",
     leagueGoals: "",
     cupMatches: "-",
     cupGoals: "",
-    emperorCupMatches: "-",
+    emperorCupMatches: "",
     emperorCupGoals: "",
-    totalMatches: "-",
+    totalMatches: "",
     totalGoals: "",
   },
 

@@ -13,7 +13,7 @@ export const player = {
   history: [
     {
       season: "",
-      division: "東京都",
+      division: "神奈川県",
       jersey: "",
       team: "読売ジュニア",
       leagueMatches: "",
@@ -41,7 +41,7 @@ export const player = {
     },
     {
       season: "1987",
-      division: "東京都１部",
+      division: "神奈川県１部",
       jersey: "",
       team: "読売ジュニア",
       leagueMatches: "",
@@ -298,7 +298,7 @@ export const player = {
     },
     {
       country: "",
-      division: "東京都１部",
+      division: "神奈川県１部",
       leagueMatches: "",
       leagueGoals: "",
       cupMatches: "-",

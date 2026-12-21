@@ -36,6 +36,9 @@ const seoDescription = `${team.season}シーズンの${team.name}${team.competit
 
 // 完成済み順位表のみリンクを表示する。未完成シーズンには表示しない。
 const standingsLinks = {
+  "1988": {
+    KANTO: "/standings/1988-kanto",
+  },
   "1988/89": {
     JSL1: "/standings/1988-89-jsl1",
     JSL2: "/standings/1988-89-jsl2",
@@ -67,7 +70,9 @@ const standingsDivision = /(?:JSL\s*1|日本サッカーリーグ\s*1|日本サ�
       ? "HOKKAIDO1"
       : /九州サッカーリーグ/.test(combinedCompetitionText)
         ? "KYUSHU"
-        : null;
+        : /関東サッカーリーグ/.test(combinedCompetitionText)
+          ? "KANTO"
+          : null;
 const standingsUrl = standingsDivision ? standingsLinks[normalizedSeason]?.[standingsDivision] : null;
 
 const birthColumnLabel =

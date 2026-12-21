@@ -75,7 +75,7 @@ export const player = {
     },
     {
       season: "1981",
-      division: "東京都",
+      division: "神奈川県",
       jersey: "",
       team: "読売ジュニア",
       leagueMatches: "",
@@ -214,7 +214,7 @@ export const player = {
       totalGoals: "",
     },
     {
-      division: "東京都",
+      division: "神奈川県",
       leagueMatches: "",
       leagueGoals: "",
       cupMatches: "-",

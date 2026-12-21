@@ -39,7 +39,7 @@ export const team = {
     league: {
       competition: "第22回関東サッカーリーグ",
       rank: 7,
-      points: "",
+      points: 15,
       wins: 7,
       draws: 1,
       losses: 10,
@@ -87,10 +87,10 @@ export const players = [
     name: "西川 稔司",
     latin: "―",
     position: "DF",
-    birth: "26歳",
+    birth: "1961年10月1日",
     size: "166cm/60kg",
     birthplace: "―",
-    previous: "順天堂大",
+    previous: "藤沢西高 - 順天堂大",
   },
   {
     number: "5",

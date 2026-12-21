@@ -1229,6 +1229,7 @@ export const teamSeasonPages = {
   "茨城教員|1988": "/teams/ibaraki-kyoin-1988",
   "東京ガス|1988": "/teams/tokyo-gas-1988",
   "韮葉サッカークラブ|1988": "/teams/kyuyou-soccer-club-1988",
+  "読売ジュニア|1988": "/teams/yomiuri-junior-1988",
 
 
 
