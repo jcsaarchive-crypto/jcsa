@@ -18,7 +18,7 @@ export const team = {
   ],
   seasonNavigation: {
     previous: { label: "88/89 日立製作所", url: "/teams/hitachi-88-89" },
-    next: { label: "90/91 日立製作所", url: "" },
+    next: { label: "90/91 日立製作所", url: "/teams/hitachi-90-91" },
   },
     transfers: {
     incoming: [

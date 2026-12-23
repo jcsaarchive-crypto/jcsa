@@ -252,7 +252,7 @@ export const players = [
     number: "10",
     name: "佐々木 博和",
     latin: "Hirokazu SASAKI",
-    position: "DF/MF",
+    position: "MF",
     birth: "1962年2月16日",
     size: "164cm/60kg",
     birthplace: "大阪府",

@@ -1131,6 +1131,12 @@ export const playerPages = {
   P01130: "/players/sakuma-katsuya",
   P01131: "/players/kobayashi-tatsuaki",
   P01132: "/players/kojima-takeshi1",
+  P01133: "/players/hoshi-takeshi",
+  P01134: "/players/kawamata-noriyuki",
+  P01135: "/players/mochizuki-tsunetoshi",
+  P01136: "/players/sato-dai",
+  P01137: "/players/shimotaira-takahiro",
+  P01138: "/players/shoji-takashi",
 
 
 
@@ -1243,6 +1249,7 @@ export const teamSeasonPages = {
   "東京ガス|1988": "/teams/tokyo-gas-1988",
   "韮葉サッカークラブ|1988": "/teams/kyuyou-soccer-club-1988",
   "読売ジュニア|1988": "/teams/yomiuri-junior-1988",
+  "日立製作所|90/91": "/teams/hitachi-90-91",
 
 
 
