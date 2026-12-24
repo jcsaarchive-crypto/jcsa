@@ -332,7 +332,7 @@ export const players = [
     id: "P00620",
     number: "23",
     name: "前川 和也",
-    latin: "Kazuya MEKAWA",
+    latin: "Kazuya MAEKAWA",
     position: "GK",
     birth: "1968年3月22日",
     size: "188.2cm/83kg",

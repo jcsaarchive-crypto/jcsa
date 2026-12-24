@@ -2,7 +2,7 @@ export const player = {
   id: "P00620",
   name: "前川 和也",
   nameKana: "まえかわ かずや",
-  nameEn: "Kazuya MEKAWA",
+  nameEn: "Kazuya MAEKAWA",
   position: "GK",
   birth: "1968年3月22日",
   death: "",

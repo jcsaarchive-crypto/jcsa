@@ -25,7 +25,7 @@ export const team = {
     },
     next: {
       label: "90/91 マツダサッカークラブ",
-      url: "",
+      url: "/teams/mazda-soccer-club-90-91",
     },
   },
     transfers: {
@@ -49,6 +49,12 @@ export const team = {
       {
         name: "アラン",
         from: "シュルーズベリー・タウンFC(イングランド)",
+        timing: "preseason",
+      },
+      {
+        playerId: "P01139",
+        name: "平田 英治",
+        from: "早稲田大",
         timing: "preseason",
       },
       {
@@ -111,7 +117,7 @@ export const players = [
     id: "P00620",
     number: "1",
     name: "前川 和也",
-    latin: "Kazuya MEKAWA",
+    latin: "Kazuya MAEKAWA",
     position: "GK",
     birth: "1968年3月22日",
     size: "188cm/84kg",
@@ -400,6 +406,17 @@ export const players = [
     size: "163cm/60kg",
     birthplace: "熊本県",
     previous: "熊本農高 - マツダSC東洋",
+  },
+  {
+    id: "P01139",
+    number: "",
+    name: "平田 英治",
+    latin: "Eiji HIRATA",
+    position: "MF",
+    birth: "1966年5月16日",
+    size: "175cm/70kg",
+    birthplace: "山口県",
+    previous: "山口高 - 早稲田大",
   },
   {
     id: "P00939",
