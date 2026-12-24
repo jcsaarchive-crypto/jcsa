@@ -87,6 +87,7 @@ export const team = {
         playerId: "P00452",
         name: "小松　晃",
         to: "京都紫光クラブ(JSL2部)",
+        toUrl: "/teams/kyoto-shiko-club-90-91",
         timing: "preseason",
       },
       {

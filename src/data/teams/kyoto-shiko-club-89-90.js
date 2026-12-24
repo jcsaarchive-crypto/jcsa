@@ -2,7 +2,7 @@ export const team = {
   name: "京都紫光クラブ",
   officialName: "京都紫光サッカークラブ",
   abbreviation: "紫光 / 京都紫光 / 紫光クラブ",
-  location: "京都府京都市下京区四条大宮下ル新三虎ビル2F",
+  location: "京都府京都市下京区四条大宮下ル 新三虎ビル2F",
   founding: {
     year: 1922,
     note: "",
@@ -25,7 +25,7 @@ export const team = {
     },
     next: {
       label: "90/91 京都紫光クラブ",
-      url: "",
+      url: "/teams/kyoto-shiko-club-90-91",
     },
   },
     transfers: {

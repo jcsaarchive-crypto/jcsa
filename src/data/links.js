@@ -1140,6 +1140,11 @@ export const playerPages = {
   P01139: "/players/hirata-eiji",
   P01140: "/players/kawano-kazumasa",
   P01141: "/players/katanosaka-tomohiro",
+  P01142: "/players/odawara-naoki",
+  P01143: "/players/nakamura-kaoru",
+  P01144: "/players/ogasa-masaki",
+  P01145: "/players/norimatsu-takashi",
+  P01146: "/players/narita-kozo",
 
 
 
@@ -1254,6 +1259,7 @@ export const teamSeasonPages = {
   "読売ジュニア|1988": "/teams/yomiuri-junior-1988",
   "日立製作所|90/91": "/teams/hitachi-90-91",
   "マツダサッカークラブ|90/91": "/teams/mazda-soccer-club-90-91",
+  "京都紫光クラブ|90/91": "/teams/kyoto-shiko-club-90-91",
 
 
 
