@@ -28,7 +28,7 @@ export const team = {
     },
     next: {
       label: "90/91 田辺製薬",
-      url: "",
+      url: "/teams/tanabe-seiyaku-90-91",
     },
   },
     transfers: {
