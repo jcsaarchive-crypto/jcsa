@@ -15,7 +15,7 @@ export const team = {
   ],
   seasonNavigation: {
     previous: { label: "88/89 住友金属工業", url: "/teams/sumitomo-metal-industries-88-89" },
-    next: { label: "90/91 住友金属工業", url: "" },
+    next: { label: "90/91 住友金属工業", url: "/teams/sumitomo-metal-industries-90-91" },
   },
     transfers: {
     incoming: [

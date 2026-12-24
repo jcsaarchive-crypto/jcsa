@@ -1145,6 +1145,9 @@ export const playerPages = {
   P01144: "/players/ogasa-masaki",
   P01145: "/players/norimatsu-takashi",
   P01146: "/players/narita-kozo",
+  P01147: "/players/asajima-hideki",
+  P01148: "/players/hokari-hirotsugu",
+  P01149: "/players/sakashita-shojiro",
 
 
 
@@ -1260,6 +1263,7 @@ export const teamSeasonPages = {
   "日立製作所|90/91": "/teams/hitachi-90-91",
   "マツダサッカークラブ|90/91": "/teams/mazda-soccer-club-90-91",
   "京都紫光クラブ|90/91": "/teams/kyoto-shiko-club-90-91",
+  "住友金属工業|90/91": "/teams/sumitomo-metal-industries-90-91",
 
 
 
