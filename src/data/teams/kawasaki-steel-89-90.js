@@ -24,7 +24,7 @@ export const team = {
     },
     next: {
       label: "90/91 川崎製鉄",
-      url: "",
+      url: "/teams/kawasaki-steel-90-91",
     },
   },
     transfers: {

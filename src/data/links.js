@@ -1151,6 +1151,11 @@ export const playerPages = {
   P01150: "/players/onishi-atsushi",
   P01151: "/players/hatakeyama-naohisa",
   P01152: "/players/kobachi-kenichi",
+  P01153: "/players/yanagi-tsuneki",
+  P01154: "/players/kinoshita-kei",
+  P01155: "/players/kajiyama-yoichi",
+  P01156: "/players/tamura-yuji",
+  P01157: "/players/nagaki-tamotsu",
 
 
 
@@ -1268,6 +1273,7 @@ export const teamSeasonPages = {
   "京都紫光クラブ|90/91": "/teams/kyoto-shiko-club-90-91",
   "住友金属工業|90/91": "/teams/sumitomo-metal-industries-90-91",
   "田辺製薬|90/91": "/teams/tanabe-seiyaku-90-91",
+  "川崎製鉄|90/91": "/teams/kawasaki-steel-90-91",
 
 
 

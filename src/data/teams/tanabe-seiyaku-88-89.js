@@ -2,7 +2,7 @@ export const team = {
   name: "田辺製薬",
   officialName: "田辺製薬(株)サッカー部",
   abbreviation: "田辺 / 田辺製薬",
-  location: "大阪市中央区道修町3-2-10",
+  location: "大阪府大阪市中央区道修町3-2-10",
   founding: {
     year: 1927,
     note: "田邊五兵衛商店サッカー部として",
