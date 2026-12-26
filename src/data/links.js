@@ -1156,6 +1156,10 @@ export const playerPages = {
   P01155: "/players/kajiyama-yoichi",
   P01156: "/players/tamura-yuji",
   P01157: "/players/nagaki-tamotsu",
+  P01158: "/players/okamoto-takeyuki",
+  P01159: "/players/inoue-takaaki",
+  P01160: "/players/shibata-koichi",
+  P01161: "/players/takita-yuki",
 
 
 
@@ -1274,6 +1278,7 @@ export const teamSeasonPages = {
   "住友金属工業|90/91": "/teams/sumitomo-metal-industries-90-91",
   "田辺製薬|90/91": "/teams/tanabe-seiyaku-90-91",
   "川崎製鉄|90/91": "/teams/kawasaki-steel-90-91",
+  "NTT関東|90/91": "/teams/ntt-kanto-90-91",
 
 
 

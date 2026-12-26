@@ -25,7 +25,7 @@ export const team = {
     },
     next: {
       label: "90/91 NTT関東",
-      url: "",
+      url: "/teams/ntt-kanto-90-91",
     },
   },
     transfers: {
