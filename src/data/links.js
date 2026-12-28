@@ -1160,6 +1160,23 @@ export const playerPages = {
   P01159: "/players/inoue-takaaki",
   P01160: "/players/shibata-koichi",
   P01161: "/players/takita-yuki",
+  P01162: "/players/morooka-shogo",
+  P01163: "/players/osaka-hiroyoshi",
+  P01164: "/players/matsumoto-masanori",
+  P01165: "/players/tadano-kazuo",
+  P01166: "/players/haryu-norio",
+  P01167: "/players/osaka-masayuki",
+  P01168: "/players/miyamura-isao",
+  P01169: "/players/maruta-kenjiro",
+  P01170: "/players/nishimura-kenji",
+  P01171: "/players/murai-kazutoshi",
+  P01172: "/players/tanaka-eiichi",
+  P01173: "/players/yamagishi-toshikazu",
+  P01174: "/players/deguchi-junichi",
+  P01175: "/players/ishibashi-katsutoshi",
+  P01176: "/players/oshima-katsuaki",
+  P01177: "/players/yano-keietsu",
+  P01178: "/players/takeuchi-nobuyuki",
 
 
 
@@ -1279,6 +1296,8 @@ export const teamSeasonPages = {
   "田辺製薬|90/91": "/teams/tanabe-seiyaku-90-91",
   "川崎製鉄|90/91": "/teams/kawasaki-steel-90-91",
   "NTT関東|90/91": "/teams/ntt-kanto-90-91",
+  "コスモ石油|90/91": "/teams/cosmo-oil-90-91",
+  "東邦チタニウム|90/91": "/teams/toho-titanium-90-91",
 
 
 

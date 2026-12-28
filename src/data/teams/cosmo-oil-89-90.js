@@ -23,7 +23,7 @@ export const team = {
     },
     next: {
       label: "90/91 コスモ石油",
-      url: "",
+      url: "/teams/cosmo-oil-90-91",
     },
   },
     transfers: {

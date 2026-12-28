@@ -22,7 +22,7 @@ export const team = {
     },
     next: {
       label: "90/91 東邦チタニウム",
-      url: "",
+      url: "/teams/toho-titanium-90-91",
     },
   },
     transfers: {
