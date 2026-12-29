@@ -23,7 +23,7 @@ export const team = {
     },
     next: {
       label: "90/91 大阪ガス",
-      url: "",
+      url: "/teams/osaka-gas-90-91",
     },
   },
     transfers: {

@@ -1188,6 +1188,12 @@ export const playerPages = {
   P01187: "/players/tominaga-tsuyoshi",
   P01188: "/players/nakamura-tetsuya",
   P01189: "/players/sato-kiyotomo",
+  P01190: "/players/nishioka-osamu",
+  P01191: "/players/ikebe-osamu",
+  P01192: "/players/higuchi-tsutomu",
+  P01193: "/players/hirosawa-yasuo",
+  P01194: "/players/kamiishida-hiromitsu",
+  P01195: "/players/yokoyama-shoji",
 
 
 
@@ -1311,6 +1317,7 @@ export const teamSeasonPages = {
   "東邦チタニウム|90/91": "/teams/toho-titanium-90-91",
   "甲府サッカークラブ|90/91": "/teams/kofu-soccer-club-90-91",
   "新日本製鐵|90/91": "/teams/shin-nippon-steel-90-91",
+  "大阪ガス|90/91": "/teams/osaka-gas-90-91",
 
 
 
