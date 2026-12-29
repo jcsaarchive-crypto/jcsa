@@ -1177,6 +1177,12 @@ export const playerPages = {
   P01176: "/players/oshima-katsuaki",
   P01177: "/players/yano-keietsu",
   P01178: "/players/takeuchi-nobuyuki",
+  P01179: "/players/nakamura-ryuji2",
+  P01180: "/players/takashima-takehiro",
+  P01181: "/players/shinoda-yoshiyuki",
+  P01182: "/players/watabe-takashi",
+  P01183: "/players/saito-shigeki",
+
 
 
 
@@ -1298,6 +1304,7 @@ export const teamSeasonPages = {
   "NTT関東|90/91": "/teams/ntt-kanto-90-91",
   "コスモ石油|90/91": "/teams/cosmo-oil-90-91",
   "東邦チタニウム|90/91": "/teams/toho-titanium-90-91",
+  "甲府サッカークラブ|90/91": "/teams/kofu-soccer-club-90-91",
 
 
 

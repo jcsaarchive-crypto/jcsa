@@ -3,7 +3,7 @@ export const team = {
   name: "甲府サッカークラブ",
   officialName: "甲府サッカークラブ",
   abbreviation: "甲府 / 甲府ク / 甲府クラブ",
-  location: "山梨県甲府市朝日5-5-11いせやビル2F",
+  location: "山梨県甲府市朝日5-5-11 いせやビル2F",
   founding: {
     year: 1965,
     note: "",
@@ -13,7 +13,7 @@ export const team = {
   competition: "日本サッカーリーグ2部（JSL2部）",
   competitionEn: "JAPAN SOCCER LEAGUE（JSL）DIVISION 2",
   mainGrounds: [
-    "緑ヶ丘スポーツ公園陸上競技場",
+    "甲府市緑が丘スポーツ公園陸上競技場",
     "韮崎市営総合運動場",
     "韮崎中央公園陸上競技場",
   ],
@@ -24,7 +24,7 @@ export const team = {
     },
     next: {
       label: "90/91 甲府サッカークラブ",
-      url: "",
+      url: "/teams/kofu-soccer-club-90-91",
     },
   },
     transfers: {
