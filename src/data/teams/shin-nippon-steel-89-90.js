@@ -22,7 +22,7 @@ export const team = {
     },
     next: {
       label: "90/91 新日本製鐵",
-      url: "",
+      url: "/teams/shin-nippon-steel-90-91",
     },
   },
     transfers: {

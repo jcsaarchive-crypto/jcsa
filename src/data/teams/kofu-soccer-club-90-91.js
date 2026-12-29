@@ -405,7 +405,7 @@ export const players = [
     previous: "機山工高",
   },
   {
-    id: "P00955",
+    id: "P00954",
     number: "26",
     name: "吉田 大介",
     latin: "Daisuke YOSHIDA",

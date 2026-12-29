@@ -1182,7 +1182,12 @@ export const playerPages = {
   P01181: "/players/shinoda-yoshiyuki",
   P01182: "/players/watabe-takashi",
   P01183: "/players/saito-shigeki",
-
+  P01184: "/players/tanaka-tetsuya",
+  P01185: "/players/watabe-ichiro",
+  P01186: "/players/kashiwagi-shinsuke",
+  P01187: "/players/tominaga-tsuyoshi",
+  P01188: "/players/nakamura-tetsuya",
+  P01189: "/players/sato-kiyotomo",
 
 
 
@@ -1305,6 +1310,7 @@ export const teamSeasonPages = {
   "コスモ石油|90/91": "/teams/cosmo-oil-90-91",
   "東邦チタニウム|90/91": "/teams/toho-titanium-90-91",
   "甲府サッカークラブ|90/91": "/teams/kofu-soccer-club-90-91",
+  "新日本製鐵|90/91": "/teams/shin-nippon-steel-90-91",
 
 
 
