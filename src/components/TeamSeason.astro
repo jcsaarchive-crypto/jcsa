@@ -45,6 +45,7 @@ const standingsLinks = {
   },
   "1989": {
     KANTO: "/standings/1989-kanto",
+    SHIKOKU: "/standings/1989-shikoku",
   },
   "1989/90": {
     JSL1: "/standings/1989-90-jsl1",
@@ -75,7 +76,9 @@ const standingsDivision = /(?:JSL\s*1|日本サッカーリーグ\s*1|日本サ�
         ? "KYUSHU"
         : /関東サッカーリーグ/.test(combinedCompetitionText)
           ? "KANTO"
-          : null;
+          : /四国サッカーリーグ/.test(combinedCompetitionText)
+            ? "SHIKOKU"
+            : null;
 const standingsUrl = standingsDivision ? standingsLinks[normalizedSeason]?.[standingsDivision] : null;
 
 const birthColumnLabel =

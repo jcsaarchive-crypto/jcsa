@@ -758,7 +758,7 @@ export const staff = [
     role: "監督",
     name: "ウーゴ・フェルナンデス(Hugo FERNANDEZ)",
   },
-  { role: "ヘッドコーチ", name: "石井　肇" },
+  { id: "P01217", role: "ヘッドコーチ", name: "石井　肇" },
   {
     role: "コーチ",
     name: "ダニエル・エンリケス(Daniel ENRIQUEZ)",

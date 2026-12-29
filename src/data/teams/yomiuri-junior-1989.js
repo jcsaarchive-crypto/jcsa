@@ -13,7 +13,7 @@ export const team = {
   competition: "関東サッカーリーグ",
   competitionEn: "KANTO SOCCER LEAGUE",
 
-  birthColumnLabel: "生年月日/年齢",
+  birthColumnLabel: "生年月日/年齢（1989年12月現在）",
 
   trainingGround: "",
 

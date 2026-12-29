@@ -1199,6 +1199,24 @@ export const playerPages = {
   P01198: "/players/wakaki-hitoshi",
   P01199: "/players/takao-keiji",
   P01200: "/players/yukawa-kazuyuki",
+  P01201: "/players/sakata-yuji",
+  P01202: "/players/sasaki-shin",
+  P01203: "/players/sato-kiyotaka",
+  P01204: "/players/kasahara-ken",
+  P01205: "/players/aoki-kazuyoshi",
+  P01206: "/players/nitta-koichiro",
+  P01207: "/players/miyoshi-koichiro",
+  P01208: "/players/omoto-norikazu",
+  P01209: "/players/yoshimura-kazuhito",
+  P01210: "/players/yoneda-taishi",
+  P01211: "/players/takaoka-shinji",
+  P01212: "/players/sagawa-seiji",
+  P01213: "/players/yamada-kazuhiro2",
+  P01214: "/players/hayashi-katsuya",
+  P01215: "/players/kajimoto-takaaki",
+  P01216: "/players/kurata-yuji",
+  P01217: "/players/ishii-hajime",
+  P01218: "/players/matsuhashi-yutaka",
 
 
 
@@ -1325,6 +1343,7 @@ export const teamSeasonPages = {
   "新日本製鐵|90/91": "/teams/shin-nippon-steel-90-91",
   "大阪ガス|90/91": "/teams/osaka-gas-90-91",
   "読売ジュニア|1989": "/teams/yomiuri-junior-1989",
+  "大塚製薬|1989": "/teams/otsuka-seiyaku-1989",
 
 
 

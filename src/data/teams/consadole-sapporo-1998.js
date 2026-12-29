@@ -246,7 +246,7 @@ export const players = [
     id: "P00315",
     number: "4",
     name: "梶野　智",
-    latin: "Satoshi KAJIJO",
+    latin: "Satoshi KAJINO",
     position: "DF",
     birth: "1965年11月9日",
     size: "177cm/71kg",
@@ -541,6 +541,7 @@ export const staff = [
     name: "フェルナンデス",
   },
   {
+    id: "P01217",
     role: "監督/ヘッドコーチ",
     name: "石井　肇",
   },
