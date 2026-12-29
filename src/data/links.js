@@ -1194,6 +1194,12 @@ export const playerPages = {
   P01193: "/players/hirosawa-yasuo",
   P01194: "/players/kamiishida-hiromitsu",
   P01195: "/players/yokoyama-shoji",
+  P01196: "/players/okamoto-masaatsu",
+  P01197: "/players/watanabe-satoshi2",
+  P01198: "/players/wakaki-hitoshi",
+  P01199: "/players/takao-keiji",
+  P01200: "/players/yukawa-kazuyuki",
+
 
 
 
@@ -1318,6 +1324,7 @@ export const teamSeasonPages = {
   "甲府サッカークラブ|90/91": "/teams/kofu-soccer-club-90-91",
   "新日本製鐵|90/91": "/teams/shin-nippon-steel-90-91",
   "大阪ガス|90/91": "/teams/osaka-gas-90-91",
+  "読売ジュニア|1989": "/teams/yomiuri-junior-1989",
 
 
 

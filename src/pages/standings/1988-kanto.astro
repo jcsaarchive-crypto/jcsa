@@ -69,7 +69,7 @@ const isRelegated = (rank) => relegatedRanks.includes(Number(rank));
 
         <div class="season-nav-item next">
           <span class="season-nav-label">翌季 →</span>
-          <span class="season-nav-unlinked">1989 関東サッカーリーグ</span>
+          <a href="/standings/1989-kanto">1989 関東サッカーリーグ</a>
         </div>
       </nav>
 
@@ -141,6 +141,10 @@ const isRelegated = (rank) => relegatedRanks.includes(Number(rank));
           </p>
         )}
       </section>
+      <section class="archive-section sources-section">
+  <h2>出典・参考資料</h2>
+  <p>『全国社会人サッカー連盟30周年記念誌』 全国社会人サッカー連盟 2006年（平成18年）</p>
+</section>
     </main>
   </body>
 </html>
@@ -430,4 +434,8 @@ const isRelegated = (rank) => relegatedRanks.includes(Number(rank));
       padding: 10px 8px;
     }
   }
+  .sources-section p {
+  font-size: 14px;
+  line-height: 1.8;
+}
 </style>

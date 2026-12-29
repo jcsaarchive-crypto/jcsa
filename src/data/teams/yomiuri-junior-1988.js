@@ -23,7 +23,7 @@ export const team = {
     },
     next: {
       label: "1989 読売ジュニア",
-      url: "",
+      url: "/teams/yomiuri-junior-1989",
     },
   },
 
