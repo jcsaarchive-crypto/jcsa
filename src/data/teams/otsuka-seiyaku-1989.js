@@ -1,7 +1,7 @@
 export const team = {
   name: "大塚製薬",
   officialName: "大塚製薬(株)サッカー部",
-  abbreviation: "大塚",
+  abbreviation: "大塚製薬",
   location: "徳島県徳島市川内町加賀須野403-10",
 
   founding: {
